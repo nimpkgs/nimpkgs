@@ -1,0 +1,66 @@
+{
+  "name": "nimtls",
+  "url": "https://github.com/cryogenicdeadfrost/nimtls",
+  "method": "git",
+  "description": "Static BearSSL TLS, tiered OS/embedded CA trust store, Sans-I/O engine, HTTP fetch, C-ABI, and readable TLS errors for Nim",
+  "license": "MIT",
+  "web": "https://github.com/cryogenicdeadfrost/nimtls",
+  "tags": [
+    "tls",
+    "ssl",
+    "bearssl",
+    "https",
+    "security",
+    "networking",
+    "x509",
+    "crypto",
+    "sans-io",
+    "c-abi"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.3.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [
+        "nimtls"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.3.1",
+        "hash": "33f4b3c58532b1c95105f17866ec7f78c695f8de",
+        "time": 1795822667
+      },
+      {
+        "tag": "v0.3.0",
+        "hash": "05f56cce5e540edec8d7bb4e9674a8e73daa6be3",
+        "time": 1795818216
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "b70cda5e2950a8bfc1ced6b7eb5281fa94e5fe3f",
+        "time": 1795816284
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "8f8304cdfff09de13b32b7c74cbe68a3dcf10c03",
+        "time": 1795605460
+      }
+    ],
+    "commit": {
+      "hash": "bdf07eb7839306d867023dcad8cd6af2a85e0c89",
+      "time": 1795823478
+    }
+  }
+}
