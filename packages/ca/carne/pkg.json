@@ -19,7 +19,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.1.7",
+      "version": "0.1.10",
       "requires": [
         {
           "name": "nim",
@@ -59,6 +59,14 @@
           "ver": {
             "kind": "verEqLater",
             "ver": "0.4.1"
+          }
+        },
+        {
+          "name": "marvdown",
+          "str": ">= 0.2.7",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.2.7"
           }
         },
         {
@@ -126,6 +134,21 @@
     "hasBin": true,
     "versions": [
       {
+        "tag": "0.1.10",
+        "hash": "53aa32d68a12fa12fdfcdea646e71c24a405bc27",
+        "time": 1795983198
+      },
+      {
+        "tag": "0.1.9",
+        "hash": "f1e0cabb21b03cd2fdde12fe706dc314e12c3829",
+        "time": 1795974372
+      },
+      {
+        "tag": "0.1.8",
+        "hash": "c8c6da7f7279e2567ff3469062346fc4c2305cc8",
+        "time": 1795966855
+      },
+      {
         "tag": "0.1.7",
         "hash": "8a4c7ebbff98aac8de77944f562641ff88f1c2ce",
         "time": 1795781336
@@ -167,8 +190,8 @@
       }
     ],
     "commit": {
-      "hash": "0399aeb3eefcb450a18dcfe78a41c03f4d54cd63",
-      "time": 1795889808
+      "hash": "53aa32d68a12fa12fdfcdea646e71c24a405bc27",
+      "time": 1795983198
     }
   }
 }

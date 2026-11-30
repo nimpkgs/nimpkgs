@@ -1,0 +1,52 @@
+{
+  "name": "personalized_song_gift",
+  "url": "https://gitlab.com/daniel7dat/personalized-song-gift-sdks",
+  "method": "git",
+  "description": "A personalized song gift with their name in the chorus, written from your story. Brief validator and create URL builder for personalized-song-gift.com.",
+  "license": "MIT",
+  "web": "https://personalized-song-gift.com/",
+  "tags": [
+    "music",
+    "audio",
+    "song",
+    "gift"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.2",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "nim"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.2",
+        "hash": "a7519047fff392d202afbb3b89caa313fa3b0926",
+        "time": 1795934048
+      },
+      {
+        "tag": "v0.1.1",
+        "hash": "5b64801ac41bf33b6fff26d5f9ce2f57e9783858",
+        "time": 1795933662
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "479af32bff46d1b4a307f81166f6858477be1457",
+        "time": 1795933414
+      }
+    ],
+    "commit": {
+      "hash": "a7519047fff392d202afbb3b89caa313fa3b0926",
+      "time": 1795934048
+    }
+  }
+}
