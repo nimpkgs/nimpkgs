@@ -25,18 +25,18 @@
         },
         {
           "name": "valido",
-          "str": "#head",
+          "str": ">= 0.1.4",
           "ver": {
-            "kind": "verSpecial",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.1.4"
           }
         },
         {
           "name": "multipart",
-          "str": "#head",
+          "str": ">= 0.1.4",
           "ver": {
-            "kind": "verSpecial",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.1.4"
           }
         },
         {
@@ -51,9 +51,16 @@
       "bin": [],
       "srcDir": "src"
     },
+    "versions": [
+      {
+        "tag": "0.1.0",
+        "hash": "6ad168bf3910c1a36901b4e0b63a330b0ae638e0",
+        "time": 1796066291
+      }
+    ],
     "commit": {
-      "hash": "283db4cf449ba8ecb16ce52951604a8638b7dd1f",
-      "time": 1782480367
+      "hash": "6ad168bf3910c1a36901b4e0b63a330b0ae638e0",
+      "time": 1796066291
     }
   }
 }

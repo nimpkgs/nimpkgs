@@ -19,7 +19,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.1.10",
+      "version": "0.1.11",
       "requires": [
         {
           "name": "nim",
@@ -124,6 +124,14 @@
             "kind": "verEqLater",
             "ver": "0.2.0"
           }
+        },
+        {
+          "name": "squeezy",
+          "str": ">= 0.1.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.1.1"
+          }
         }
       ],
       "bin": [
@@ -133,6 +141,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.1.11",
+        "hash": "b5c3ff086781db213556530e214390d6d4033e69",
+        "time": 1796052821
+      },
       {
         "tag": "0.1.10",
         "hash": "53aa32d68a12fa12fdfcdea646e71c24a405bc27",
@@ -190,8 +203,8 @@
       }
     ],
     "commit": {
-      "hash": "53aa32d68a12fa12fdfcdea646e71c24a405bc27",
-      "time": 1795983198
+      "hash": "b5c3ff086781db213556530e214390d6d4033e69",
+      "time": 1796052821
     }
   }
 }

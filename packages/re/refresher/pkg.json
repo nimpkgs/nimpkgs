@@ -1,0 +1,36 @@
+{
+  "name": "refresher",
+  "url": "https://gitlab.com/aceoflaguna/refresher.git",
+  "method": "git",
+  "description": "Background jobs for Nim 2, inspired by .NET's Hangfire. Supports PostgreSQL, MySQL/MariaDB or in-memory with a web dashboard",
+  "license": "MIT",
+  "web": "https://gitlab.com/aceoflaguna/refresher",
+  "doc": "https://gitlab.com/aceoflaguna/refresher/-/blob/main/DOCS.md",
+  "tags": [
+    "scheduler",
+    "task",
+    "job",
+    "background"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "c137ac46cf9be1f57345035a9c10026491425e02",
+      "time": 1796045522
+    }
+  }
+}

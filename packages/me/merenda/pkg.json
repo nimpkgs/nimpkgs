@@ -17,14 +17,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.32.8",
+      "version": "0.33.1",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.10",
+          "str": ">= 2.2.12",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.10"
+            "ver": "2.2.12"
           }
         },
         {
@@ -85,10 +85,10 @@
         },
         {
           "name": "sigils",
-          "str": ">= 0.37.3",
+          "str": "0.38.0",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.37.3"
+            "kind": "verEq",
+            "ver": "0.38.0"
           }
         },
         {
@@ -108,6 +108,14 @@
           }
         },
         {
+          "name": "https://github.com/elcritch/thetos",
+          "str": "#cef29ed2044eaf51e131cb2d35425d806f71e5b1",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        },
+        {
           "name": "https://github.com/elcritch/variant",
           "str": "#fix/ic-type-ids",
           "ver": {
@@ -117,9 +125,9 @@
         },
         {
           "name": "kiwiberry",
-          "str": "#4d273da93f67d8e5d6317898851772b32fa635ec",
+          "str": "^= 0.6.1",
           "ver": {
-            "kind": "verSpecial",
+            "kind": "verCaret",
             "ver": ""
           }
         },
@@ -227,6 +235,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.33.1",
+        "hash": "f40f55fc8047e298dcdf70bca61dfc09d4eaa440",
+        "time": 1796108240
+      },
       {
         "tag": "v0.32.8",
         "hash": "a8ded7bb4ebad62c71fe08ca8442d7e9ddec99ae",
@@ -719,8 +732,8 @@
       }
     ],
     "commit": {
-      "hash": "c9e5bf2096a6db830953930f58e799746b661855",
-      "time": 1795921454
+      "hash": "c07fb4bda324670a7d60144864ead74897a1ff7d",
+      "time": 1796112092
     }
   }
 }

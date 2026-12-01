@@ -14,10 +14,10 @@
       "requires": [
         {
           "name": "nim",
-          "str": "2.2.12",
+          "str": "2.2.14",
           "ver": {
             "kind": "verEq",
-            "ver": "2.2.12"
+            "ver": "2.2.14"
           }
         },
         {
@@ -334,6 +334,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v26.11.2",
+        "hash": "a90a9dedca2e66221bc61a02fa2c996c86bc0e75",
+        "time": 1796082806
+      },
       {
         "tag": "v26.10.2",
         "hash": "0abc0dd0fc0750a8875c49089d074f7d7197b62c",
@@ -1041,8 +1046,8 @@
       }
     ],
     "commit": {
-      "hash": "0abc0dd0fc0750a8875c49089d074f7d7197b62c",
-      "time": 1792750550
+      "hash": "a90a9dedca2e66221bc61a02fa2c996c86bc0e75",
+      "time": 1796082806
     }
   }
 }

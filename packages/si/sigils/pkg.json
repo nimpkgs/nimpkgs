@@ -16,7 +16,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.39.0",
+      "version": "0.39.4",
       "requires": [
         {
           "name": "nim",
@@ -52,10 +52,10 @@
         },
         {
           "name": "https://github.com/elcritch/thetos",
-          "str": ">= 0.9.0",
+          "str": ">= 0.10.1",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.9.0"
+            "ver": "0.10.1"
           }
         }
       ],
@@ -63,6 +63,21 @@
       "srcDir": "."
     },
     "versions": [
+      {
+        "tag": "v0.39.4",
+        "hash": "7bc31d8a3b5ef577cdd469b3ff21070013fae1a6",
+        "time": 1796107805
+      },
+      {
+        "tag": "v0.39.3",
+        "hash": "450752cbbdcba844ea06ffd1a61bf67679de589e",
+        "time": 1796079083
+      },
+      {
+        "tag": "v0.39.2",
+        "hash": "5a46dfdda630493889cf1d8a3a74a8d6c1fc1476",
+        "time": 1796076420
+      },
       {
         "tag": "v0.39.0",
         "hash": "814b0334c980ec8c2251daf6c83f762f8d7d22d6",
@@ -560,8 +575,8 @@
       }
     ],
     "commit": {
-      "hash": "814b0334c980ec8c2251daf6c83f762f8d7d22d6",
-      "time": 1796021563
+      "hash": "7bc31d8a3b5ef577cdd469b3ff21070013fae1a6",
+      "time": 1796107805
     }
   }
 }

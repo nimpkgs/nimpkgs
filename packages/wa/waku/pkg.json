@@ -15,14 +15,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.41.0",
+      "version": "0.40.1",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.12",
+          "str": "2.2.6",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "2.2.12"
+            "kind": "verEq",
+            "ver": "2.2.6"
           }
         },
         {
@@ -99,10 +99,10 @@
         },
         {
           "name": "libp2p",
-          "str": "2.5.1",
+          "str": "2.4.1",
           "ver": {
             "kind": "verEq",
-            "ver": "2.5.1"
+            "ver": "2.4.1"
           }
         },
         {
@@ -331,7 +331,23 @@
         },
         {
           "name": "https://github.com/status-im/nim-leopard",
-          "str": "#3a24aa1f4b7ce227e8d30c51357ae241cf6b478d",
+          "str": "#b1868c6f2e794666e6cc43ac9aefe8828f4a78b4",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        },
+        {
+          "name": "https://github.com/vacp2p/nim-lsquic",
+          "str": "#fb293834a3f90368e1f6c57aec2360cf8d840c5a",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        },
+        {
+          "name": "https://github.com/vacp2p/nim-jwt.git",
+          "str": "#057ec95eb5af0eea9c49bfe9025b3312c95dc5f2",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -339,7 +355,7 @@
         },
         {
           "name": "https://github.com/logos-co/nim-libp2p-mix",
-          "str": "#ed6a72a990143cfc6b667223c7d0c38e408b348e",
+          "str": "#3f256aa03d2d36fea0b5206b41a6328da4f5c412",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -347,7 +363,7 @@
         },
         {
           "name": "https://github.com/logos-co/mix-rln-spam-protection-plugin",
-          "str": "#f1b2430297cad2bc4034fce0207f1d59ded6a47e",
+          "str": "#7b5c7cfafbffe4e47aeb46838633645afacdb73c",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -358,6 +374,16 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.40.1",
+        "hash": "9ca18c88ce7468f20e0f5dfd685cd6e6a40644d4",
+        "time": 1796043378
+      },
+      {
+        "tag": "v0.41.1",
+        "hash": "afdfc7e5a87ec9084f52e55041f1412e82602987",
+        "time": 1796037926
+      },
       {
         "tag": "v0.41.0",
         "hash": "2a76fd0f659c8b17eac5deb3f2c093ab817ed99b",
@@ -725,8 +751,8 @@
       }
     ],
     "commit": {
-      "hash": "686d3b78084fb567a288378b10297fd31a07de8f",
-      "time": 1795827910
+      "hash": "e19b2a655489f150ff11b04e429df60358cae640",
+      "time": 1796131470
     }
   }
 }

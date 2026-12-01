@@ -1,0 +1,43 @@
+{
+  "name": "freemusicvideo",
+  "url": "https://gitlab.com/daniel7dat/freemusicvideo-sdks",
+  "method": "git",
+  "description": "Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Local LRC validator, Suno metatag cleaner & 16:9/9:16 safe-zone helper.",
+  "license": "MIT",
+  "web": "https://freemusicvideo.ai/",
+  "tags": [
+    "music",
+    "video",
+    "lyrics",
+    "audio",
+    "suno"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "nim_src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "d49e103d9ce775322af48d2f8b3b55a35aa1ef54",
+        "time": 1796102785
+      }
+    ],
+    "commit": {
+      "hash": "757025af834eaf2c992d5f0811c348af146b6597",
+      "time": 1796138912
+    }
+  }
+}
