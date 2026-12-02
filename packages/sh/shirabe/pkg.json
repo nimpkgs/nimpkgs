@@ -1,0 +1,48 @@
+{
+  "name": "shirabe",
+  "url": "https://github.com/fox0430/shirabe",
+  "method": "git",
+  "description": "Gitignore-aware recursive file listing and grep",
+  "license": "MIT",
+  "web": "https://github.com/fox0430/shirabe",
+  "tags": [
+    "cli",
+    "command-line",
+    "file",
+    "find",
+    "grep",
+    "search"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.10"
+          }
+        },
+        {
+          "name": "reni",
+          "str": ">= 0.3.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.3.0"
+          }
+        }
+      ],
+      "bin": [
+        "sb"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "commit": {
+      "hash": "8ab119d9675193d2691be757248ea1896ba2ed20",
+      "time": 1796238780
+    }
+  }
+}
