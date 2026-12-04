@@ -1,0 +1,36 @@
+{
+  "name": "jsbuiltins",
+  "url": "https://github.com/nimpylib/jsbuiltins",
+  "method": "git",
+  "description": "extending of std/jsffi; import js types and ffi",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/jsbuiltins",
+  "doc": "https://jsbuiltins.nimpylib.org",
+  "tags": [
+    "library",
+    "utils",
+    "js",
+    "javascript"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "4e35489a68584cf9e446723ac7ddb13b9849dbd3",
+      "time": 1794408110
+    }
+  }
+}

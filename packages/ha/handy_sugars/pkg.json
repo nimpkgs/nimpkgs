@@ -1,0 +1,35 @@
+{
+  "name": "handy_sugars",
+  "url": "https://github.com/nimpylib/handy_sugars",
+  "method": "git",
+  "description": "handy syntax sugars like `impExp`",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/handy_sugars",
+  "doc": "https://handy-sugars.nimpylib.org",
+  "tags": [
+    "library",
+    "pure",
+    "macros"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "3608849da6179ec9a51802213c9be16c48fe2144",
+      "time": 1796281518
+    }
+  }
+}

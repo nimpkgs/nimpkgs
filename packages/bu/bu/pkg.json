@@ -30,7 +30,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.19.1",
+      "version": "0.19.2",
       "requires": [
         {
           "name": "nim",
@@ -42,18 +42,18 @@
         },
         {
           "name": "cligen",
-          "str": ">= 1.11.0",
+          "str": ">= 1.12.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.11.0"
+            "ver": "1.12.0"
           }
         },
         {
           "name": "adix",
-          "str": ">= 0.7.8",
+          "str": ">= 0.7.9",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.7.8"
+            "ver": "0.7.9"
           }
         },
         {
@@ -66,10 +66,10 @@
         },
         {
           "name": "fitl",
-          "str": ">= 0.6.6",
+          "str": ">= 0.6.7",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.6.6"
+            "ver": "0.6.7"
           }
         },
         {
@@ -98,14 +98,15 @@
         "crp",
         "ndelta",
         "dfr",
+        "nLoc",
         "tmpls",
-        "zeh",
         "oft",
         "keydowns",
         "mova",
         "sr",
-        "ac",
+        "zeh",
         "rr",
+        "ac",
         "cfold",
         "widths",
         "funnel",
@@ -160,6 +161,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.19.2",
+        "hash": "c5b3d14fb2fae8d99e8b904acfb099cde2cd99dd",
+        "time": 1796295423
+      },
       {
         "tag": "0.19.1",
         "hash": "3cb325002eb3395de03db06c13caca8962a0fbc4",
@@ -552,8 +558,8 @@
       }
     ],
     "commit": {
-      "hash": "32b0adec82ab8d627b3b322065b652f3fc355f26",
-      "time": 1791540844
+      "hash": "c5b3d14fb2fae8d99e8b904acfb099cde2cd99dd",
+      "time": 1796295423
     }
   }
 }

@@ -1,0 +1,44 @@
+{
+  "name": "nimpatch",
+  "url": "https://github.com/nimpylib/nimpatch",
+  "method": "git",
+  "description": "patches for older versions of Nim (bug fixer)",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/nimpatch",
+  "doc": "https://nimpatch.nimpylib.org",
+  "tags": [
+    "library",
+    "ffi",
+    "interop",
+    "interoperability",
+    "macros"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.1",
+        "hash": "573a043d24001f4ff9da81d7550a13bb83b20759",
+        "time": 1790688644
+      }
+    ],
+    "commit": {
+      "hash": "1ff4c22ab79bfd8cdee8c2f94ecf49db665b7df4",
+      "time": 1796283482
+    }
+  }
+}

@@ -4,7 +4,8 @@
   "method": "git",
   "description": "Python-like repr, ascii, hex/oct/bin, ...",
   "license": "MIT",
-  "web": "https://pyrepr.nimpylib.org",
+  "web": "https://github.com/nimpylib/pyrepr",
+  "doc": "https://pyrepr.nimpylib.org",
   "tags": [
     "library",
     "pylib",

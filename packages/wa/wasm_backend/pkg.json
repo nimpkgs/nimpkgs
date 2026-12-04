@@ -4,7 +4,8 @@
   "method": "git",
   "description": "utils to support compiling Nim to WASM target",
   "license": "MIT",
-  "web": "https://wasm-backend.nimpylib.org",
+  "web": "https://github.com/nimpylib/wasm_backend",
+  "doc": "https://wasm-backend.nimpylib.org",
   "tags": [
     "utils",
     "wasm",

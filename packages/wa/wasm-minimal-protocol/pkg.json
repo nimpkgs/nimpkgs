@@ -1,10 +1,11 @@
 {
   "name": "wasm-minimal-protocol",
-  "url": "https://github.com/nimpylib/wasm-minimal-protocol",
+  "url": "https://github.com/nimpylib/wasm_minimal_protocol",
   "method": "git",
   "description": "macros and helpers to write Typst Plugin in Nim",
   "license": "MIT",
-  "web": "https://wasm-minimal-protocol.nimpylib.org",
+  "web": "https://github.com/nimpylib/wasm_minimal_protocol",
+  "doc": "https://wasm-minimal-protocol.nimpylib.org",
   "tags": [
     "library",
     "utils",

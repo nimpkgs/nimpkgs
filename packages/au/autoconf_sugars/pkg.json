@@ -1,0 +1,37 @@
+{
+  "name": "autoconf_sugars",
+  "url": "https://github.com/nimpylib/autoconf_sugars",
+  "method": "git",
+  "description": "sugars allowing to write autoconf functions in Nim; e.g. inspect if a C func exist",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/autoconf_sugars",
+  "doc": "https://autoconf-sugars.nimpylib.org",
+  "tags": [
+    "library",
+    "ffi",
+    "interop",
+    "interoperability",
+    "macros"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "229ae072acb79b8c8c794ddc48a3dca126e476ef",
+      "time": 1786093111
+    }
+  }
+}

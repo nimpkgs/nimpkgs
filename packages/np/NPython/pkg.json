@@ -4,7 +4,8 @@
   "method": "git",
   "description": "Python interpreter implemented in Nim, supporting JS backends",
   "license": "MIT",
-  "web": "https://nimpylib.org",
+  "web": "https://play.nimpylib.org",
+  "doc": "https://npython.nimpylib.org",
   "tags": [
     "pylib",
     "python",

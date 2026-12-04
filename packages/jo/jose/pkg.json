@@ -46,9 +46,16 @@
       "bin": [],
       "srcDir": "src"
     },
+    "versions": [
+      {
+        "tag": "0.1.0",
+        "hash": "02f53a47c68d3e95f9036f3fcd614bd5ac3502a7",
+        "time": 1796332958
+      }
+    ],
     "commit": {
-      "hash": "4c9f5428293d85749e3cb3ff890c54198723d65b",
-      "time": 1789892874
+      "hash": "02f53a47c68d3e95f9036f3fcd614bd5ac3502a7",
+      "time": 1796332958
     }
   }
 }
