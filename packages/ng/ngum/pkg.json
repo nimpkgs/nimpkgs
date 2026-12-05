@@ -1,0 +1,57 @@
+{
+  "name": "ngum",
+  "url": "https://github.com/cheeseonamonkey/nim-ngum",
+  "method": "git",
+  "description": "A Nim port of Gum with composable terminal styling, layouts, widgets and interactive prompts.",
+  "license": "MIT+",
+  "web": "https://github.com/cheeseonamonkey/nim-ngum",
+  "tags": [
+    "terminal",
+    "tui",
+    "cli",
+    "ansi",
+    "styling",
+    "prompts",
+    "widgets"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.3.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        },
+        {
+          "name": "graphemes",
+          "str": ">= 0.12.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.12.0"
+          }
+        },
+        {
+          "name": "unicodedb",
+          "str": ">= 0.14.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.14.0"
+          }
+        }
+      ],
+      "bin": [
+        "ngum"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "commit": {
+      "hash": "5256dd45e0699247f1761f6660386b76f34aab3d",
+      "time": 1796350703
+    }
+  }
+}
