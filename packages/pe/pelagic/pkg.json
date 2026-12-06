@@ -1,0 +1,51 @@
+{
+  "name": "pelagic",
+  "url": "https://github.com/DelfinVT-uwu/pelagic",
+  "method": "git",
+  "description": "Experimental cryptography library with post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA, Falcon, FrodoKEM, HQC, Classic McEliece), Ed25519, X25519, AES-GCM, ChaCha20-Poly1305, SHA-2, SHA-3, BLAKE2 and Argon2. Not audited.",
+  "license": "Apache-2.0",
+  "web": "https://github.com/DelfinVT-uwu/pelagic",
+  "doc": "https://delfinvt-uwu.github.io/pelagic/",
+  "tags": [
+    "crypto",
+    "cryptography",
+    "post-quantum",
+    "ml-kem",
+    "ml-dsa",
+    "slh-dsa",
+    "aes",
+    "chacha20",
+    "ed25519",
+    "x25519",
+    "sha3",
+    "argon2"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.0.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.0.1",
+        "hash": "5c6df9b12e57547864681d08b315dd2f71ad9de1",
+        "time": 1796490157
+      }
+    ],
+    "commit": {
+      "hash": "5c6df9b12e57547864681d08b315dd2f71ad9de1",
+      "time": 1796490157
+    }
+  }
+}
