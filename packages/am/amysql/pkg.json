@@ -14,7 +14,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.7.5",
+      "version": "0.8.0",
       "requires": [
         {
           "name": "nim",
@@ -34,18 +34,10 @@
         },
         {
           "name": "regex",
-          "str": "any version",
+          "str": ">= 0.20.2",
           "ver": {
-            "kind": "verAny",
-            "ver": ""
-          }
-        },
-        {
-          "name": "zstd",
-          "str": "any version",
-          "ver": {
-            "kind": "verAny",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.20.2"
           }
         },
         {
@@ -57,7 +49,7 @@
           }
         },
         {
-          "name": "chronos",
+          "name": "db_connector",
           "str": "any version",
           "ver": {
             "kind": "verAny",
@@ -69,6 +61,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v0.8.0",
+        "hash": "a7c423d66f83b59929264506519a94bb085fb1e2",
+        "time": 1796458603
+      },
       {
         "tag": "v0.7.6",
         "hash": "44ba4c2fd97f388e88e7389895bf427f5c1d9942",
@@ -121,8 +118,8 @@
       }
     ],
     "commit": {
-      "hash": "a7c423d66f83b59929264506519a94bb085fb1e2",
-      "time": 1796458603
+      "hash": "15dff3a5767e3150519dd31bb184104607df7803",
+      "time": 1796558541
     }
   }
 }

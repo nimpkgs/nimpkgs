@@ -27,10 +27,10 @@
         },
         {
           "name": "reni",
-          "str": ">= 0.3.0",
+          "str": ">= 0.4.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.3.0"
+            "ver": "0.4.0"
           }
         }
       ],
@@ -41,8 +41,8 @@
     },
     "hasBin": true,
     "commit": {
-      "hash": "0da9cf286f9d659de258178f11a144ced3f3c1bc",
-      "time": 1796500238
+      "hash": "583f72a902bcc2d7b3853bdffe564733b73029f8",
+      "time": 1796581127
     }
   }
 }
