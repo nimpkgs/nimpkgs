@@ -1,0 +1,42 @@
+{
+  "name": "Admiral",
+  "url": "https://gitlab.com/aceoflaguna/admiral.git",
+  "method": "git",
+  "description": "A web database manager for PostgreSQL, MySQL and MariaDB",
+  "license": "MIT",
+  "web": "https://gitlab.com/aceoflaguna/admiral",
+  "doc": "https://gitlab.com/aceoflaguna/admiral/-/blob/main/README.md",
+  "tags": [
+    "adminer",
+    "admin",
+    "sql",
+    "manager",
+    "postgresql",
+    "mysql",
+    "mariadb"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [
+        "admiral"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "commit": {
+      "hash": "14d35451e221186699b63ec8a8675779fd9e7f28",
+      "time": 1796722742
+    }
+  }
+}

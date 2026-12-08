@@ -1,0 +1,39 @@
+{
+  "name": "Radiance",
+  "url": "https://gitlab.com/aceoflaguna/radiance.git",
+  "method": "git",
+  "description": "A fully asynchronous PostgreSQL, MySQL and MariaDB driver for Nim 2",
+  "license": "MIT",
+  "web": "https://gitlab.com/aceoflaguna/radiance",
+  "doc": "https://gitlab.com/aceoflaguna/radiance/-/blob/main/DOCS.md",
+  "tags": [
+    "async",
+    "sql",
+    "driver",
+    "mariadb",
+    "mysql",
+    "postgresql",
+    "postgres"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "36a5441a89d46eb74e5a50850b691a7f8661f5b8",
+      "time": 1796528357
+    }
+  }
+}

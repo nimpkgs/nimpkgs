@@ -1,0 +1,36 @@
+{
+  "name": "Alchemist",
+  "url": "https://gitlab.com/aceoflaguna/alchemist.git",
+  "method": "git",
+  "description": "Fully async web microframework for Nim. Epoll on Linux. ExpressJS style of coding",
+  "license": "MIT",
+  "web": "https://gitlab.com/aceoflaguna/alchemist",
+  "doc": "https://gitlab.com/aceoflaguna/alchemist/-/blob/main/DOCS.md",
+  "tags": [
+    "framework",
+    "micro",
+    "web",
+    "http"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "f055d07de18399b71cc4ef39ef4081c40f5c3efd",
+      "time": 1796724280
+    }
+  }
+}

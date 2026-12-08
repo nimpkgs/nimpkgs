@@ -15,22 +15,22 @@
   ],
   "meta": {
     "nimble": {
-      "version": "3.0.0",
+      "version": "7.0.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 1.0.0",
+          "str": ">= 1.6.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.0.0"
+            "ver": "1.6.0"
           }
         },
         {
           "name": "nap",
-          "str": ">= 3.0.0",
+          "str": ">= 6.0.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "3.0.0"
+            "ver": "6.0.0"
           }
         }
       ],
@@ -41,6 +41,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v7.0.0",
+        "hash": "9a557b606ee16edd2b6e254b042a55aa6ef567f0",
+        "time": 1796685403
+      },
       {
         "tag": "3.0.0",
         "hash": "28f9a69a018d664e8d5404365368c4e7bbb64a62",
@@ -73,8 +78,8 @@
       }
     ],
     "commit": {
-      "hash": "73e55431c2ef150edfa0b877fc093fe674a200aa",
-      "time": 1796328414
+      "hash": "9a557b606ee16edd2b6e254b042a55aa6ef567f0",
+      "time": 1796685403
     }
   }
 }

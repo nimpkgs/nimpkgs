@@ -1,0 +1,37 @@
+{
+  "name": "Midas",
+  "url": "https://gitlab.com/aceoflaguna/midas.git",
+  "method": "git",
+  "description": "A friendly JSON library in the spirit of Newtonsoft.Json: a mutable document model, path queries, typed (de)serialization, and errors you can actually debug",
+  "license": "MIT",
+  "web": "https://gitlab.com/aceoflaguna/midas",
+  "doc": "https://gitlab.com/aceoflaguna/midas/-/blob/main/DOCS.md",
+  "tags": [
+    "json",
+    "serialization",
+    "deserialization",
+    "serialize",
+    "deserialize"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "82a7b548b4138885e0cc36f4acbe8f00e8e7cb65",
+      "time": 1796529689
+    }
+  }
+}

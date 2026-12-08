@@ -1,0 +1,84 @@
+{
+  "name": "goldie",
+  "url": "https://github.com/madprops/goldie",
+  "method": "git",
+  "description": "Fast, multi-threaded recursive text and regex file searcher",
+  "license": "GPL-3.0-only",
+  "web": "https://github.com/madprops/goldie",
+  "tags": [
+    "search",
+    "grep",
+    "cli",
+    "regex",
+    "files"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "3.0.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        },
+        {
+          "name": "nap",
+          "str": ">= 6.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "6.0.0"
+          }
+        }
+      ],
+      "bin": [
+        "goldie"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v3.0.1",
+        "hash": "2206c5dbe4bcae6096caf6b831b176d244dfd390",
+        "time": 1796687076
+      },
+      {
+        "tag": "v3.0.0",
+        "hash": "d55f0f6ae6da2c1389d10fccd78ef866e43fdc05",
+        "time": 1796685755
+      },
+      {
+        "tag": "0.8.0",
+        "hash": "254982b13ff8644bc24b14e7df8c84118d531f77",
+        "time": 1727740562
+      },
+      {
+        "tag": "0.7.0",
+        "hash": "01b4c4058239d2ea96a41a62b61ae8f9f8926dab",
+        "time": 1724921076
+      },
+      {
+        "tag": "0.6.9",
+        "hash": "f01959f40b536a622045280d5df923773a91b66d",
+        "time": 1724489765
+      },
+      {
+        "tag": "0.6.6",
+        "hash": "547259b8bb16dc12c25a9f8e59c4611b642ff34a",
+        "time": 1724465089
+      },
+      {
+        "tag": "0.5.0",
+        "hash": "d512a3aa2ce262b7248b028c6b3c98ffeb805935",
+        "time": 1724448096
+      }
+    ],
+    "commit": {
+      "hash": "2206c5dbe4bcae6096caf6b831b176d244dfd390",
+      "time": 1796687076
+    }
+  }
+}
