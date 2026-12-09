@@ -45,6 +45,7 @@
     "commit": {
       "hash": "d1524ec10af553b4bc302b213321aece0948aeda",
       "time": 1795101865
-    }
+    },
+    "status": "Unreachable"
   }
 }

@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.34.2",
+      "version": "0.36.0",
       "requires": [
         {
           "name": "nim",
@@ -69,10 +69,10 @@
         },
         {
           "name": "https://github.com/elcritch/figdraw",
-          "str": "0.50.2",
+          "str": "0.52.2",
           "ver": {
             "kind": "verEq",
-            "ver": "0.50.2"
+            "ver": "0.52.2"
           }
         },
         {
@@ -84,11 +84,11 @@
           }
         },
         {
-          "name": "sigils",
-          "str": ">= 0.39.4",
+          "name": "sigils#b092436e36a441a4516d721853620eccbb015245",
+          "str": "",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.39.4"
+            "kind": "verEq",
+            "ver": ""
           }
         },
         {
@@ -109,10 +109,10 @@
         },
         {
           "name": "https://github.com/elcritch/thetos",
-          "str": ">= 0.10.1",
+          "str": ">= 0.17.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.10.1"
+            "ver": "0.17.0"
           }
         },
         {
@@ -153,14 +153,6 @@
           "ver": {
             "kind": "verEqLater",
             "ver": "0.5.1"
-          }
-        },
-        {
-          "name": "https://github.com/elcritch/nim-markdown#fix",
-          "str": "",
-          "ver": {
-            "kind": "verEq",
-            "ver": ""
           }
         },
         {
@@ -243,6 +235,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.36.0",
+        "hash": "70f14bb8d2f0e58890958cee37e85c7d17b68a1b",
+        "time": 1796812442
+      },
       {
         "tag": "v0.34.2",
         "hash": "eeca87ed0710a33192b89a3b2ab12b5d2826421d",
@@ -755,8 +752,8 @@
       }
     ],
     "commit": {
-      "hash": "b8c8f466f01c3e7de9ce9ffc80c60f63e0b48334",
-      "time": 1796581128
+      "hash": "70f14bb8d2f0e58890958cee37e85c7d17b68a1b",
+      "time": 1796812442
     }
   }
 }

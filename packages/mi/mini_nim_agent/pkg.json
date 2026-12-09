@@ -1,0 +1,57 @@
+{
+  "name": "mini_nim_agent",
+  "url": "https://github.com/cheeseonamonkey/mini-nim-agent",
+  "method": "git",
+  "description": "A minimal terminal-based software engineering agent for interactive use and CI workflows",
+  "license": "MIT+",
+  "web": "https://github.com/cheeseonamonkey/mini-nim-agent",
+  "tags": [
+    "agent",
+    "cli",
+    "automation"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.2.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.10"
+          }
+        },
+        {
+          "name": "ngum",
+          "str": ">= 0.4.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.4.0"
+          }
+        }
+      ],
+      "bin": [
+        "mini-nim-agent"
+      ],
+      "srcDir": ""
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.2.0",
+        "hash": "d37f232da38a95a1ec8c95040d22c23b7e2e021c",
+        "time": 1796733711
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "779ca694ff66b36ab699fc87a133fd8c59cba092",
+        "time": 1796713225
+      }
+    ],
+    "commit": {
+      "hash": "d37f232da38a95a1ec8c95040d22c23b7e2e021c",
+      "time": 1796733711
+    }
+  }
+}

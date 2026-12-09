@@ -16,7 +16,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "requires": [
         {
           "name": "nim",
@@ -31,6 +31,11 @@
       "srcDir": "."
     },
     "versions": [
+      {
+        "tag": "v1.2.0-d, v1.2.0-crystal, v1.2.0, racket-v1.2.0, licd-tool-v1.2.0, bindings/ocaml/v1.2.0, bindings/go/v1.2.0, 1.2.0-swift",
+        "hash": "490dc9800b3d4eef9dcc2e11cee57a8022a90cf4",
+        "time": 1796806461
+      },
       {
         "tag": "racket-v1.1.1",
         "hash": "6ebad01a14e269dbc2978aa3d73482093592868a",
@@ -83,8 +88,8 @@
       }
     ],
     "commit": {
-      "hash": "f5fb3be2b16a817e9d73068ca966579b9465bc4d",
-      "time": 1796049779
+      "hash": "490dc9800b3d4eef9dcc2e11cee57a8022a90cf4",
+      "time": 1796806461
     }
   }
 }

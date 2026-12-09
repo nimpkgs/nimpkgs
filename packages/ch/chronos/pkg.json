@@ -18,7 +18,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "4.4.1",
+      "version": "4.6.0",
       "requires": [
         {
           "name": "nim",
@@ -30,10 +30,10 @@
         },
         {
           "name": "bearssl",
-          "str": ">= 0.2.13",
+          "str": ">= 0.2.14",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.13"
+            "ver": "0.2.14"
           }
         },
         {
@@ -73,6 +73,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v4.6.0",
+        "hash": "4df99a511ad12ee90fe758004c22d9e6fac83e60",
+        "time": 1796742581
+      },
       {
         "tag": "v4.4.1",
         "hash": "40f8087c815403d64e3dd4044411022cc4bedd5b",
@@ -165,8 +170,8 @@
       }
     ],
     "commit": {
-      "hash": "5982e249e9510cd29a4b4740fd7b11db6dfea9f6",
-      "time": 1796147469
+      "hash": "4df99a511ad12ee90fe758004c22d9e6fac83e60",
+      "time": 1796742581
     }
   }
 }
