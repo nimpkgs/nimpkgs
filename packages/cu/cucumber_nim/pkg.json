@@ -1,0 +1,42 @@
+{
+  "name": "cucumber_nim",
+  "url": "https://github.com/somenoe/cucumber-nim",
+  "method": "git",
+  "description": "Cucumber Wire server for Nim step definitions",
+  "license": "MIT",
+  "web": "https://github.com/somenoe/cucumber-nim",
+  "tags": [
+    "testing",
+    "bdd",
+    "cucumber",
+    "gherkin"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "95868a68f4b17d4c8b5d18868504cda8865b5b53",
+        "time": 1796879794
+      }
+    ],
+    "commit": {
+      "hash": "95868a68f4b17d4c8b5d18868504cda8865b5b53",
+      "time": 1796879794
+    }
+  }
+}

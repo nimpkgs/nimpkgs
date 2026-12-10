@@ -1,0 +1,52 @@
+{
+  "name": "nimium",
+  "url": "https://github.com/Niminem/nimium",
+  "method": "git",
+  "description": "Browser-based IDE for Nim (with first-class AI chat integration)",
+  "license": "MIT",
+  "web": "https://github.com/Niminem/nimium",
+  "tags": [
+    "ide",
+    "editor",
+    "ai"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.12",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.12"
+          }
+        },
+        {
+          "name": "neel",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        }
+      ],
+      "bin": [
+        "nimium"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v1.0.0",
+        "hash": "5c8961e4fd276f6f57870e5c2a642cbb1ecb04a8",
+        "time": 1796852944
+      }
+    ],
+    "commit": {
+      "hash": "531d4823685f76a28999cb35607f1ac03d0a63b1",
+      "time": 1796853919
+    }
+  }
+}

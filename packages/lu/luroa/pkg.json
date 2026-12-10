@@ -1,0 +1,44 @@
+{
+  "name": "luroa",
+  "url": "https://github.com/ck1387/luroa-nim",
+  "method": "git",
+  "description": "Dual-engine AI image and video spec helpers, flat-rate plan calculator, and FFmpeg utilities for Luroa AI",
+  "license": "MIT",
+  "web": "https://luroa.ai/",
+  "tags": [
+    "ai",
+    "video",
+    "image",
+    "sdk",
+    "pricing",
+    "ffmpeg"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "d96fb867e01961cd1549c1031250f52c34a4f9e4",
+        "time": 1796902511
+      }
+    ],
+    "commit": {
+      "hash": "d96fb867e01961cd1549c1031250f52c34a4f9e4",
+      "time": 1796902511
+    }
+  }
+}

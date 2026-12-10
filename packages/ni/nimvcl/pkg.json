@@ -1,0 +1,123 @@
+{
+  "name": "nimvcl",
+  "url": "https://github.com/Vyrnexis/nimvcl",
+  "method": "git",
+  "description": "Delphi VCL-style UI library for Nim, drawn with SDL3",
+  "license": "MIT",
+  "web": "https://github.com/Vyrnexis/nimvcl",
+  "tags": [
+    "gui",
+    "ui",
+    "sdl3",
+    "vcl",
+    "delphi",
+    "widgets",
+    "desktop"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.6.2",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        },
+        {
+          "name": "https://github.com/nim-lang/sdl3",
+          "str": ">= 1.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.1"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.6.2",
+        "hash": "900441b59608a3de79633e75ed4d2d339bcdf78e",
+        "time": 1796903099
+      },
+      {
+        "tag": "v0.6.1",
+        "hash": "02132cfb69bad35005968a6edb132a4f5203d127",
+        "time": 1796708161
+      },
+      {
+        "tag": "v0.6.0",
+        "hash": "3740e132fe93b82b59ede808fcec4738541a78b0",
+        "time": 1796705445
+      },
+      {
+        "tag": "v0.5.1",
+        "hash": "9492fa93c4f7ee840c102732eb7b5aa6227ae395",
+        "time": 1796564801
+      },
+      {
+        "tag": "v0.5.0",
+        "hash": "e2e43836bb20a858b25167493ab93490b14de003",
+        "time": 1796137995
+      },
+      {
+        "tag": "v0.4.1",
+        "hash": "c378d54cf6b45e3d469233de0b288c0140449e0a",
+        "time": 1795222735
+      },
+      {
+        "tag": "v0.4.0",
+        "hash": "71a20d7b4ab81479492c0cd9f1206ab7411d6314",
+        "time": 1795216178
+      },
+      {
+        "tag": "v0.3.0",
+        "hash": "e8fb53adb0b16f64060fcdca0c8ac4fd316e0c94",
+        "time": 1795210851
+      },
+      {
+        "tag": "v0.2.1",
+        "hash": "3aea2099271e770e7aacefcf000f6810f672be0d",
+        "time": 1795132653
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "97880f62cfd74711cf10a2b24a0b060732e58989",
+        "time": 1795131519
+      },
+      {
+        "tag": "v0.1.4",
+        "hash": "4c0beb30076f150f5117927aa2f47774f77dd72b",
+        "time": 1795093533
+      },
+      {
+        "tag": "v0.1.3",
+        "hash": "9b70a4916b93aa2d4cd6921e73fb79e3ecc32bd5",
+        "time": 1795059185
+      },
+      {
+        "tag": "v0.1.2",
+        "hash": "46086430b2cbf2dc05e7ea6baba013e819fe849d",
+        "time": 1795043949
+      },
+      {
+        "tag": "v0.1.1",
+        "hash": "0a7d7dc441d0a57918c4e289dba9433d09c53568",
+        "time": 1794992870
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "a95b98a94329dcd1e54bf70ab58a17ddc2f347bb",
+        "time": 1794989955
+      }
+    ],
+    "commit": {
+      "hash": "aaa8bf2a7252fba645dbc73473eec126660f2199",
+      "time": 1796907410
+    }
+  }
+}

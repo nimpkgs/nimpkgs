@@ -18,7 +18,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.52.2",
+      "version": "0.53.2",
       "requires": [
         {
           "name": "nim",
@@ -62,10 +62,10 @@
         },
         {
           "name": "https://github.com/elcritch/harfbuzzy",
-          "str": ">= 0.7.3",
+          "str": ">= 0.8.1",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.7.3"
+            "ver": "0.8.1"
           }
         },
         {
@@ -169,6 +169,21 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v0.53.2",
+        "hash": "de809f1064cfa42f607518b4fcd1dfce121908d1",
+        "time": 1796904152
+      },
+      {
+        "tag": "v0.53.1",
+        "hash": "dfdd6a909fa521f12c6ec9123ea2b8da71ee038f",
+        "time": 1796849388
+      },
+      {
+        "tag": "v0.53.0",
+        "hash": "da7e959b1b708ef6caa3717bf7e305b4b59a228b",
+        "time": 1796823811
+      },
       {
         "tag": "v0.52.2",
         "hash": "cca748db7e34041bacc6e41b59a20c7aa698d67b",
@@ -516,8 +531,8 @@
       }
     ],
     "commit": {
-      "hash": "cca748db7e34041bacc6e41b59a20c7aa698d67b",
-      "time": 1796812078
+      "hash": "de809f1064cfa42f607518b4fcd1dfce121908d1",
+      "time": 1796904152
     }
   }
 }
