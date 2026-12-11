@@ -1,0 +1,166 @@
+{
+  "name": "nimrad",
+  "url": "https://github.com/Vyrnexis/NimRAD",
+  "method": "git",
+  "description": "A Delphi-style RAD IDE with a visual form designer for building nimvcl applications",
+  "license": "MIT",
+  "web": "https://github.com/Vyrnexis/NimRAD",
+  "tags": [
+    "ide",
+    "rad",
+    "gui",
+    "delphi",
+    "nimvcl",
+    "sdl3",
+    "designer"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.7.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        },
+        {
+          "name": "nimvcl",
+          "str": ">= 0.6.5",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.6.5"
+          }
+        }
+      ],
+      "bin": [
+        "nimrad"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.7.1",
+        "hash": "6f9e71cceeb69a6810c5a66ada570dfa56f1daf4",
+        "time": 1796985732
+      },
+      {
+        "tag": "v0.7.0",
+        "hash": "5c1ce457ed0ed4fe6bdb32408ff6bb0c34daa30e",
+        "time": 1796978534
+      },
+      {
+        "tag": "v0.6.0",
+        "hash": "45f0a59081085ef7ddd132e029d9b0ecc3ee0284",
+        "time": 1796962513
+      },
+      {
+        "tag": "v0.5.2",
+        "hash": "39d502b32ba5911498a8b69ce4b6986f322bdf7e",
+        "time": 1796954512
+      },
+      {
+        "tag": "v0.5.1",
+        "hash": "bef40212f5c8cfe69b0b0e69eeb1c75669ca74ef",
+        "time": 1796914194
+      },
+      {
+        "tag": "v0.5.0",
+        "hash": "e76d0a1b12e2800bd862a521792f0fdb92a91b5b",
+        "time": 1796903101
+      },
+      {
+        "tag": "v0.4.2",
+        "hash": "e606f700f79cc13e26cad3c63b52467cdac16a90",
+        "time": 1796709711
+      },
+      {
+        "tag": "v0.4.1",
+        "hash": "8856f12e5b28b29add8f2bb35c7ac97d633c7442",
+        "time": 1796706038
+      },
+      {
+        "tag": "v0.4.0",
+        "hash": "105597c39dec6af4ab3f5b7e3c1ccad1177b5eb4",
+        "time": 1796703713
+      },
+      {
+        "tag": "v0.3.4",
+        "hash": "494366bebe1a4e96e7664d9dc56b74d5142cd9cb",
+        "time": 1796701742
+      },
+      {
+        "tag": "v0.3.3",
+        "hash": "929526a07ce7dfdaabbb8718ccc1ccc0ed837d29",
+        "time": 1796138036
+      },
+      {
+        "tag": "v0.3.2",
+        "hash": "1f044d893a6a6fed8bf99a321d70779350829821",
+        "time": 1795223099
+      },
+      {
+        "tag": "v0.3.1",
+        "hash": "2dc0b8f3991447f19062e9c8ee73c35637f8560b",
+        "time": 1795219060
+      },
+      {
+        "tag": "v0.3.0",
+        "hash": "ade6f2d75491fc36c87e80a0e344b9a12ed5b519",
+        "time": 1795217556
+      },
+      {
+        "tag": "v0.2.1",
+        "hash": "51d6efef98913749c140a34191f75ed996bffadf",
+        "time": 1795132660
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "761b07c0c2ada7a915987d5259ed367b7249b95f",
+        "time": 1795131522
+      },
+      {
+        "tag": "v0.1.6",
+        "hash": "2c58eb0291d4169cdca31d340b8ddc03a24d5f5c",
+        "time": 1795096405
+      },
+      {
+        "tag": "v0.1.5",
+        "hash": "93148e1ad2a441ba20c38aed6defefaedd85b656",
+        "time": 1795095015
+      },
+      {
+        "tag": "v0.1.4",
+        "hash": "5f146da2526357f7df90a316bdb8a2cda855a938",
+        "time": 1795093543
+      },
+      {
+        "tag": "v0.1.3",
+        "hash": "cd8a9fc35889336cd0099f92ab4287bb13877405",
+        "time": 1795059569
+      },
+      {
+        "tag": "v0.1.2",
+        "hash": "7465a4785a03066da3f570d9eb861b08c0ee2821",
+        "time": 1795045478
+      },
+      {
+        "tag": "v0.1.1",
+        "hash": "646657f2500bb0e58215a29dabdb0fc873ed6fea",
+        "time": 1795043967
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "c1a5a531668ff93e200e5f565ccc2e24db1b6d9b",
+        "time": 1795039761
+      }
+    ],
+    "commit": {
+      "hash": "b1d6dfc37acd867469cf1a7f4de30aa6d6c48c7a",
+      "time": 1796986820
+    }
+  }
+}

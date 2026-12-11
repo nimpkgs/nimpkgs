@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.36.0",
+      "version": "0.36.2",
       "requires": [
         {
           "name": "nim",
@@ -69,10 +69,10 @@
         },
         {
           "name": "https://github.com/elcritch/figdraw",
-          "str": "0.52.2",
+          "str": ">= 0.53.2",
           "ver": {
-            "kind": "verEq",
-            "ver": "0.52.2"
+            "kind": "verEqLater",
+            "ver": "0.53.2"
           }
         },
         {
@@ -84,11 +84,11 @@
           }
         },
         {
-          "name": "sigils#b092436e36a441a4516d721853620eccbb015245",
-          "str": "",
+          "name": "https://github.com/elcritch/sigils",
+          "str": "0.41.2",
           "ver": {
             "kind": "verEq",
-            "ver": ""
+            "ver": "0.41.2"
           }
         },
         {
@@ -235,6 +235,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.36.2",
+        "hash": "bdeb3496596864dbf4da89145548be3ee8c2b6d6",
+        "time": 1796912331
+      },
       {
         "tag": "v0.36.0",
         "hash": "70f14bb8d2f0e58890958cee37e85c7d17b68a1b",
@@ -752,8 +757,8 @@
       }
     ],
     "commit": {
-      "hash": "70f14bb8d2f0e58890958cee37e85c7d17b68a1b",
-      "time": 1796812442
+      "hash": "bdeb3496596864dbf4da89145548be3ee8c2b6d6",
+      "time": 1796912331
     }
   }
 }

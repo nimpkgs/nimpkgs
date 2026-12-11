@@ -15,14 +15,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.4.2",
+      "version": "0.5.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.0.16",
+          "str": ">= 2.2.14",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.0.16"
+            "ver": "2.2.14"
           }
         },
         {
@@ -43,7 +43,7 @@
         },
         {
           "name": "chronos",
-          "str": ">= 4.4.0 & < 4.6.0",
+          "str": ">= 4.4.0 & < 4.8.0",
           "ver": {
             "kind": "verIntersect",
             "ver": ""
@@ -95,6 +95,11 @@
     },
     "versions": [
       {
+        "tag": "v0.5.0",
+        "hash": "828709b9b2e4672f6909c5eafe9d455dde6f0731",
+        "time": 1796938867
+      },
+      {
         "tag": "v0.4.2",
         "hash": "3f7ec0e0241f0abe6b4d6a124c6a2b6755c4b9da",
         "time": 1787649743
@@ -126,8 +131,8 @@
       }
     ],
     "commit": {
-      "hash": "084ca2f289747760469f9e3232c4fafb59c7326e",
-      "time": 1795718709
+      "hash": "828709b9b2e4672f6909c5eafe9d455dde6f0731",
+      "time": 1796938867
     }
   }
 }

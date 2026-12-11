@@ -15,38 +15,22 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.7.0",
+      "version": "0.8.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 1.6.0",
+          "str": ">= 2.2.14",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.6.0"
+            "ver": "2.2.14"
           }
         },
         {
-          "name": "stew",
-          "str": "any version",
+          "name": "chronicles",
+          "str": ">= 0.12.0",
           "ver": {
-            "kind": "verAny",
-            "ver": ""
-          }
-        },
-        {
-          "name": "nimcrypto",
-          "str": "any version",
-          "ver": {
-            "kind": "verAny",
-            "ver": ""
-          }
-        },
-        {
-          "name": "stint",
-          "str": "any version",
-          "ver": {
-            "kind": "verAny",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.12.0"
           }
         },
         {
@@ -66,19 +50,19 @@
           }
         },
         {
-          "name": "chronicles",
-          "str": "any version",
+          "name": "json_serialization",
+          "str": ">= 0.4.2",
           "ver": {
-            "kind": "verAny",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.4.2"
           }
         },
         {
-          "name": "websock",
-          "str": ">= 0.2.1 & < 0.5.0",
+          "name": "nimcrypto",
+          "str": ">= 0.7.0",
           "ver": {
-            "kind": "verIntersect",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.7.0"
           }
         },
         {
@@ -90,18 +74,34 @@
           }
         },
         {
-          "name": "json_serialization",
-          "str": ">= 0.4.2",
+          "name": "stew",
+          "str": ">= 0.6.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.4.2"
+            "ver": "0.6.4"
+          }
+        },
+        {
+          "name": "stint",
+          "str": ">= 0.9.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.9.0"
           }
         },
         {
           "name": "unittest2",
-          "str": "any version",
+          "str": ">= 0.2.0",
           "ver": {
-            "kind": "verAny",
+            "kind": "verEqLater",
+            "ver": "0.2.0"
+          }
+        },
+        {
+          "name": "websock",
+          "str": ">= 0.2.1 & < 0.6.0",
+          "ver": {
+            "kind": "verIntersect",
             "ver": ""
           }
         }
@@ -110,6 +110,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.8.0",
+        "hash": "cf506daf71fcfe85c4f8ac6a9571c6a561e8d6fd",
+        "time": 1796941488
+      },
       {
         "tag": "v0.7.0",
         "hash": "07a7e2fe5df53f9fccc8f91c81892112a289de0b",
@@ -142,8 +147,8 @@
       }
     ],
     "commit": {
-      "hash": "debf33cabf7be009a2e905d4c7921b85eb7ca6dd",
-      "time": 1793241092
+      "hash": "cf506daf71fcfe85c4f8ac6a9571c6a561e8d6fd",
+      "time": 1796941488
     }
   }
 }

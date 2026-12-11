@@ -14,14 +14,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "2.4.3",
+      "version": "2.5.2",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.4",
+          "str": ">= 2.2.6",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.4"
+            "ver": "2.2.6"
           }
         },
         {
@@ -42,10 +42,10 @@
         },
         {
           "name": "https://github.com/vacp2p/nim-boringssl",
-          "str": ">= 0.0.11",
+          "str": ">= 0.0.17",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.0.11"
+            "ver": "0.0.17"
           }
         },
         {
@@ -114,18 +114,18 @@
         },
         {
           "name": "lsquic",
-          "str": ">= 0.9.0",
+          "str": ">= 0.11.3",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.9.0"
+            "ver": "0.11.3"
           }
         },
         {
           "name": "protobuf_serialization",
-          "str": ">= 0.6.0",
+          "str": ">= 0.6.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.6.0"
+            "ver": "0.6.2"
           }
         },
         {
@@ -149,6 +149,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v2.5.2",
+        "hash": "7a92a5b1991c7cdaa6b1a74fee5ff43aa9591acf",
+        "time": 1796990707
+      },
       {
         "tag": "v2.4.3",
         "hash": "daf841f1bbf38847a2d882b094fdaa94e56b3622",
@@ -411,8 +416,8 @@
       }
     ],
     "commit": {
-      "hash": "b9745f4feb037aa46a20c7d92e1e761f24310028",
-      "time": 1796909185
+      "hash": "25cdbab41cb62dbf81584be2648bd36e8038f1af",
+      "time": 1796996276
     }
   }
 }

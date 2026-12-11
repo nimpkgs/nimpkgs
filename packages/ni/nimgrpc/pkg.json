@@ -18,7 +18,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.9.0",
+      "version": "0.10.0",
       "requires": [
         {
           "name": "nim",
@@ -29,11 +29,19 @@
           }
         },
         {
-          "name": "bearssl",
-          "str": ">= 0.3.1",
+          "name": "https://github.com/zystem/nim-bearssl",
+          "str": "#ce8ff94f2482322ea9ca684f1d456af994ea67bb",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.3.1"
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        },
+        {
+          "name": "https://github.com/zystem/nim-bearssl-tls",
+          "str": "#411348fc98657ac273338b5606151228d5ab35ec",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
           }
         },
         {
@@ -52,6 +60,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.10.0",
+        "hash": "125a02e38da0ef2d61487d099bf2643038f56f3c",
+        "time": 1796857707
+      },
       {
         "tag": "v0.9.0",
         "hash": "a147b7f40bb427bbf468845cd9468aab8041b0a8",
@@ -124,8 +137,8 @@
       }
     ],
     "commit": {
-      "hash": "125a02e38da0ef2d61487d099bf2643038f56f3c",
-      "time": 1796857707
+      "hash": "c87a6ecbc25731ca98ee104ecef8f688c2106454",
+      "time": 1796927470
     }
   }
 }
