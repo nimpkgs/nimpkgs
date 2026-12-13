@@ -1,0 +1,59 @@
+{
+  "name": "shapeshifter",
+  "url": "https://github.com/emilianomsilva/shapeshifter",
+  "method": "git",
+  "description": "Build-time HTML/CSS to native desktop UI compiler and pure-Nim 2D/3D engine (Chrome CDP extractor, Flutter-style widgets, OpenGL/Wayland/X11, wasm32 engine). Zero dependencies.",
+  "license": "MIT",
+  "web": "https://github.com/emilianomsilva/shapeshifter",
+  "tags": [
+    "gui",
+    "ui",
+    "widgets",
+    "html",
+    "css",
+    "opengl",
+    "desktop",
+    "wasm"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.3.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.4.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.4.0"
+          }
+        }
+      ],
+      "bin": [
+        "cli/shapeshifter_cli"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.3.1",
+        "hash": "e2f9e6ec7b769b9277a6635b1c6b318b749d0308",
+        "time": 1797073355
+      },
+      {
+        "tag": "v0.3.0",
+        "hash": "e230337a62dd4633b78c2e46cb9e55e99365a3ab",
+        "time": 1797057429
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "0bee76df4d6ec21c5d5e18beb4b55c49593a2d68",
+        "time": 1797050762
+      }
+    ],
+    "commit": {
+      "hash": "f8fac2d965162477c0cffa6fa6c0d34dceebf2cc",
+      "time": 1797073445
+    }
+  }
+}

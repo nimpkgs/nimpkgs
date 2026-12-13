@@ -24,11 +24,11 @@
           }
         },
         {
-          "name": "silky",
-          "str": ">= 0.0.1",
+          "name": "https://github.com/treeform/silky",
+          "str": "#538b8a0a17cac5175b70e045b3dd02ae3ec6db58",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.0.1"
+            "kind": "verSpecial",
+            "ver": ""
           }
         },
         {
@@ -44,8 +44,8 @@
       "srcDir": "src"
     },
     "commit": {
-      "hash": "85e37b8e544ff53301fe3f84a4a499b1720f88cd",
-      "time": 1794839764
+      "hash": "ebca5845b2c07ae8c2d988f5926b8461c130c4c6",
+      "time": 1797100815
     }
   }
 }

@@ -1,0 +1,42 @@
+{
+  "name": "marky",
+  "url": "https://github.com/treeform/marky",
+  "method": "git",
+  "description": "A Markdown subset parser with a node tree and HTML renderer.",
+  "license": "MIT",
+  "web": "https://github.com/treeform/marky",
+  "tags": [
+    "markdown",
+    "parser",
+    "html",
+    "renderer"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.4",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.4"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "270dc2e4abe2a6f11b197a358ca87f5032e44a06",
+        "time": 1797011171
+      }
+    ],
+    "commit": {
+      "hash": "270dc2e4abe2a6f11b197a358ca87f5032e44a06",
+      "time": 1797011171
+    }
+  }
+}
