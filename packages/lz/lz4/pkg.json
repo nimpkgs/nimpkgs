@@ -15,10 +15,10 @@
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.0",
+          "str": ">= 2.2.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.0"
+            "ver": "2.2.4"
           }
         }
       ],
@@ -26,8 +26,8 @@
       "srcDir": "src"
     },
     "commit": {
-      "hash": "df3d581ad83b3b210da9dad91ee51690277db80b",
-      "time": 1796894965
+      "hash": "d11f39d74140c5ee8fae39132da25e4ec069d844",
+      "time": 1797244644
     }
   }
 }

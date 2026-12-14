@@ -15,7 +15,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.1.1",
+      "version": "0.2.1",
       "requires": [
         {
           "name": "nim",
@@ -27,10 +27,10 @@
         },
         {
           "name": "reni",
-          "str": ">= 0.4.1",
+          "str": ">= 0.5.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.4.1"
+            "ver": "0.5.0"
           }
         }
       ],
@@ -39,6 +39,16 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.2.1",
+        "hash": "032bb00549db1514634084290731a5e7691bc4c5",
+        "time": 1797189994
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "4fc3cd5d987eac6fa72cb1dc81cea44b49ef6cb1",
+        "time": 1797187962
+      },
       {
         "tag": "v0.1.1",
         "hash": "6db0cb8c026856d9f4fa71efb4e479090de5ebcc",
@@ -51,8 +61,8 @@
       }
     ],
     "commit": {
-      "hash": "6b9f176325268f12c7d75573b935daf3da1a6008",
-      "time": 1797153150
+      "hash": "032bb00549db1514634084290731a5e7691bc4c5",
+      "time": 1797189994
     }
   }
 }

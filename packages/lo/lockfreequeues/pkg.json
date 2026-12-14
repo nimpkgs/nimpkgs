@@ -22,7 +22,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "5.1.8",
+      "version": "5.1.9",
       "requires": [
         {
           "name": "nim",
@@ -50,10 +50,10 @@
         },
         {
           "name": "typestates",
-          "str": ">= 0.14.0 & < 0.15.0",
+          "str": ">= 0.14.1",
           "ver": {
-            "kind": "verIntersect",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.14.1"
           }
         }
       ],
@@ -61,6 +61,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v5.1.9",
+        "hash": "95f520e211ec6fbd9521b558c5cc5d758d37443e",
+        "time": 1797188499
+      },
       {
         "tag": "v5.1.8",
         "hash": "6a3edd122e9291f85b7e001675b09449338d0984",
@@ -188,8 +193,8 @@
       }
     ],
     "commit": {
-      "hash": "cb7b75fba5b4cced254b6ab6ccb1b459efb38375",
-      "time": 1794597350
+      "hash": "f8d89f9371b272752aa1589db72f484d77c9c307",
+      "time": 1797229331
     }
   }
 }

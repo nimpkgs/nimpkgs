@@ -15,7 +15,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.8.4",
+      "version": "0.9.0",
       "requires": [
         {
           "name": "nim",
@@ -59,10 +59,10 @@
         },
         {
           "name": "sandwall",
-          "str": ">= 0.5.8",
+          "str": ">= 0.5.30",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.5.8"
+            "ver": "0.5.30"
           }
         },
         {
@@ -74,19 +74,19 @@
           }
         },
         {
+          "name": "nimdiff",
+          "str": ">= 0.1.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.1.0"
+          }
+        },
+        {
           "name": "zippy",
           "str": ">= 0.10",
           "ver": {
             "kind": "verEqLater",
             "ver": "0.10"
-          }
-        },
-        {
-          "name": "ws",
-          "str": ">= 0.6.0",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.6.0"
           }
         }
       ],
@@ -97,6 +97,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.9.0",
+        "hash": "e982b6996809b0c46af702f2b160673b32b2fcd6",
+        "time": 1797175093
+      },
       {
         "tag": "0.8.4",
         "hash": "e938c59d69e67edd0db20b8ddd6d1791f9a90904",
@@ -249,8 +254,8 @@
       }
     ],
     "commit": {
-      "hash": "40f7fa7cca37429ecc89a91bef7edbb6244e67cb",
-      "time": 1797160814
+      "hash": "aacfed488f7a6f62a1b38119c6de6f637ff4c2e9",
+      "time": 1797250010
     }
   }
 }

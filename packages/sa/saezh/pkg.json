@@ -1,0 +1,43 @@
+{
+  "name": "saezh",
+  "url": "https://github.com/Alex-PLACET/saezh",
+  "method": "git",
+  "description": "Apache Arrow columnar in-memory format for Nim",
+  "license": "Apache-2.0",
+  "web": "https://github.com/Alex-PLACET/saezh",
+  "tags": [
+    "arrow",
+    "apache-arrow",
+    "columnar",
+    "dataframe",
+    "data"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "ecf2b7ddd62f86683ed8bac3b3a29086e7d83ac2",
+        "time": 1797243980
+      }
+    ],
+    "commit": {
+      "hash": "ecf2b7ddd62f86683ed8bac3b3a29086e7d83ac2",
+      "time": 1797243980
+    }
+  }
+}
