@@ -15,14 +15,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.40.1",
+      "version": "0.42.0",
       "requires": [
         {
           "name": "nim",
-          "str": "2.2.6",
+          "str": ">= 2.2.12",
           "ver": {
-            "kind": "verEq",
-            "ver": "2.2.6"
+            "kind": "verEqLater",
+            "ver": "2.2.12"
           }
         },
         {
@@ -99,10 +99,10 @@
         },
         {
           "name": "libp2p",
-          "str": "2.4.1",
+          "str": "2.5.2",
           "ver": {
             "kind": "verEq",
-            "ver": "2.4.1"
+            "ver": "2.5.2"
           }
         },
         {
@@ -139,7 +139,7 @@
         },
         {
           "name": "https://github.com/status-im/nim-websock",
-          "str": "#0432dc445c500b20963ef4b76e585c1a3943c254",
+          "str": "#3f7ec0e0241f0abe6b4d6a124c6a2b6755c4b9da",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -227,7 +227,7 @@
         },
         {
           "name": "https://github.com/status-im/nim-metrics",
-          "str": "#9f2e1d4a4164deb37603b16cedd1707408ee5955",
+          "str": "#b56bfb8656bd135f0be17d4da95680e86f71e8b4",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -306,8 +306,8 @@
           }
         },
         {
-          "name": "https://github.com/logos-messaging/nim-sds.git",
-          "str": "#4b08d508dbfa69c0e2e3883db67adf1fe5a0c994",
+          "name": "https://github.com/logos-messaging/nim-sds",
+          "str": "#v0.4.0",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -315,7 +315,7 @@
         },
         {
           "name": "https://github.com/NagyZoltanPeter/nim-brokers.git",
-          "str": "#fd97eb355eee5d14594e0b4599964eff00648ec7",
+          "str": "#02d6f4bb26c94a44a80383f8827fd59b4e32e97f",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -323,7 +323,7 @@
         },
         {
           "name": "https://github.com/logos-messaging/nim-segmentation",
-          "str": "#0593ef7c9267b0204093fe202bec477b2dbf824c",
+          "str": "#ba3afb7b5ed695ed76d5e9eaa8a61897986de1b7",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -331,23 +331,7 @@
         },
         {
           "name": "https://github.com/status-im/nim-leopard",
-          "str": "#b1868c6f2e794666e6cc43ac9aefe8828f4a78b4",
-          "ver": {
-            "kind": "verSpecial",
-            "ver": ""
-          }
-        },
-        {
-          "name": "https://github.com/vacp2p/nim-lsquic",
-          "str": "#fb293834a3f90368e1f6c57aec2360cf8d840c5a",
-          "ver": {
-            "kind": "verSpecial",
-            "ver": ""
-          }
-        },
-        {
-          "name": "https://github.com/vacp2p/nim-jwt.git",
-          "str": "#057ec95eb5af0eea9c49bfe9025b3312c95dc5f2",
+          "str": "#3a24aa1f4b7ce227e8d30c51357ae241cf6b478d",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -355,7 +339,7 @@
         },
         {
           "name": "https://github.com/logos-co/nim-libp2p-mix",
-          "str": "#3f256aa03d2d36fea0b5206b41a6328da4f5c412",
+          "str": "#ed6a72a990143cfc6b667223c7d0c38e408b348e",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -363,7 +347,7 @@
         },
         {
           "name": "https://github.com/logos-co/mix-rln-spam-protection-plugin",
-          "str": "#7b5c7cfafbffe4e47aeb46838633645afacdb73c",
+          "str": "#39014a0ae679f125a8eeea4aa3928c3c67ec59ce",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -374,6 +358,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.42.0-rc.0",
+        "hash": "4cda4976b322bc5192aac1b2eaad72d9a933f4fe",
+        "time": 1797289583
+      },
       {
         "tag": "v0.40.1",
         "hash": "9ca18c88ce7468f20e0f5dfd685cd6e6a40644d4",
@@ -751,8 +740,8 @@
       }
     ],
     "commit": {
-      "hash": "c0c54c366af83d87d4099817fa2576231143f77a",
-      "time": 1797253571
+      "hash": "b37872b9c12dd4291f4956fa4cc2e0ce60e787f5",
+      "time": 1797302585
     }
   }
 }

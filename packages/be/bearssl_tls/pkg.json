@@ -1,0 +1,56 @@
+{
+  "name": "bearssl_tls",
+  "url": "https://github.com/zystem/nim-bearssl-tls",
+  "method": "git",
+  "description": "I/O-free TLS 1.3 and 1.2 client and server on BearSSL (the zystem/BearSSL fork)",
+  "license": "MIT",
+  "web": "https://github.com/zystem/nim-bearssl-tls",
+  "tags": [
+    "tls",
+    "ssl",
+    "bearssl",
+    "crypto",
+    "network"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.3.4",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.12",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.12"
+          }
+        },
+        {
+          "name": "https://github.com/zystem/nim-bearssl",
+          "str": "#ce8ff94f2482322ea9ca684f1d456af994ea67bb",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.3.4",
+        "hash": "202d7c9e38d653868be55dfa88fa7ef2bf688f8d",
+        "time": 1797278066
+      },
+      {
+        "tag": "v0.1.3",
+        "hash": "411348fc98657ac273338b5606151228d5ab35ec",
+        "time": 1796852114
+      }
+    ],
+    "commit": {
+      "hash": "b87fc6c66b18211a2f150acddc6a9f20fe173d7b",
+      "time": 1797354048
+    }
+  }
+}

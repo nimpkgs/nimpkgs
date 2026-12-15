@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.36.2",
+      "version": "0.37.0",
       "requires": [
         {
           "name": "nim",
@@ -69,26 +69,34 @@
         },
         {
           "name": "https://github.com/elcritch/figdraw",
-          "str": ">= 0.53.2",
+          "str": ">= 0.54.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.53.2"
+            "ver": "0.54.0"
           }
         },
         {
-          "name": "harfbuzzy",
-          "str": ">= 0.7.1",
+          "name": "https://github.com/nimbase/harfnim",
+          "str": ">= 0.3.6",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.7.1"
+            "ver": "0.3.6"
+          }
+        },
+        {
+          "name": "https://github.com/elcritch/harfbuzzy",
+          "str": ">= 0.8.5",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.8.5"
           }
         },
         {
           "name": "https://github.com/elcritch/sigils",
-          "str": "0.41.2",
+          "str": "0.42.0",
           "ver": {
             "kind": "verEq",
-            "ver": "0.41.2"
+            "ver": "0.42.0"
           }
         },
         {
@@ -221,10 +229,10 @@
         },
         {
           "name": "https://github.com/elcritch/binny",
-          "str": ">= 0.14.1",
+          "str": ">= 0.14.5",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.14.1"
+            "ver": "0.14.5"
           }
         }
       ],
@@ -235,6 +243,16 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.37.0",
+        "hash": "5af849098950178ae7ca25306f0b09a1fb23c90b",
+        "time": 1797360893
+      },
+      {
+        "tag": "v0.36.3",
+        "hash": "5ebf5bd2e2eefef909c39f124cb2e3ff2ab4b7e3",
+        "time": 1797343779
+      },
       {
         "tag": "v0.36.2",
         "hash": "bdeb3496596864dbf4da89145548be3ee8c2b6d6",
@@ -757,8 +775,8 @@
       }
     ],
     "commit": {
-      "hash": "c631f1d29a0761373ffd75e6b631930b18005754",
-      "time": 1797186309
+      "hash": "5af849098950178ae7ca25306f0b09a1fb23c90b",
+      "time": 1797360893
     }
   }
 }

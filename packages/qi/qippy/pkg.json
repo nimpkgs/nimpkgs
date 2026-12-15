@@ -1,0 +1,44 @@
+{
+  "name": "qippy",
+  "url": "https://github.com/qouver/qippy",
+  "method": "git",
+  "description": "Pure Nim deflate, zlib, gzip and zip. Maintained fork of zippy",
+  "license": "MIT",
+  "web": "https://github.com/qouver/qippy",
+  "tags": [
+    "compression",
+    "deflate",
+    "gzip",
+    "zlib",
+    "zip",
+    "tarball"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.0.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.0.10"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "0.1.0",
+        "hash": "c2ae0f132e8a5965b47d09efa97f9772a6541041",
+        "time": 1797312125
+      }
+    ],
+    "commit": {
+      "hash": "c2ae0f132e8a5965b47d09efa97f9772a6541041",
+      "time": 1797312125
+    }
+  }
+}

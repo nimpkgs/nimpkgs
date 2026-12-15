@@ -14,22 +14,22 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.13.0",
+      "version": "0.14.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.6",
+          "str": ">= 2.4.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.6"
+            "ver": "2.4.2"
           }
         },
         {
           "name": "zippy",
-          "str": ">= 0.10.20",
+          "str": "#e41dfa36a19d739a2be7493211decadbe451031d",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.10.20"
+            "kind": "verSpecial",
+            "ver": ""
           }
         },
         {
@@ -53,6 +53,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "0.14.0",
+        "hash": "ff88e3ea0ca3f4e0a8e404d8ee970e5840c86aa7",
+        "time": 1797267669
+      },
       {
         "tag": "0.13.0",
         "hash": "bf2ee85a1160fbcf156f894e995c825657007ef0",
@@ -325,8 +330,8 @@
       }
     ],
     "commit": {
-      "hash": "2ac3a36ea5ee022b83cdefe4e6583cc507ddf012",
-      "time": 1797251867
+      "hash": "c020e20cc51963a0ce15036638abfed5e57599d4",
+      "time": 1797314250
     }
   }
 }
