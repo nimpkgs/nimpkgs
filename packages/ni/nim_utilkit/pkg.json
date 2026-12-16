@@ -1,0 +1,39 @@
+{
+  "name": "nim_utilkit",
+  "url": "https://github.com/zkopt-dev/nim_utilkit",
+  "method": "git",
+  "description": "Nim's utility library",
+  "license": "LGPL-3.0-linking-exception",
+  "web": "https://github.com/zkopt-dev/nim_utilkit",
+  "tags": [
+    "utility",
+    "time",
+    "bigdecimal",
+    "bigint",
+    "decimal",
+    "optimize",
+    "macro",
+    "endian"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.12",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.12"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "71b6ad96a5e825521a45c6b49b89af5addd86d6a",
+      "time": 1797409446
+    }
+  }
+}

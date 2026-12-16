@@ -1,0 +1,64 @@
+{
+  "name": "nifoy",
+  "url": "https://github.com/puffball1567/nifoy",
+  "method": "git",
+  "description": "Frontend build tool for NIF templates and Nim application logic using Vite.",
+  "license": "MIT",
+  "web": "https://github.com/puffball1567/nifoy",
+  "tags": [
+    "frontend",
+    "nif",
+    "vite",
+    "javascript",
+    "cli"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.2.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        },
+        {
+          "name": "nifkit",
+          "str": ">= 0.5.2",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.5.2"
+          }
+        }
+      ],
+      "bin": [
+        "nifoy"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.2.1",
+        "hash": "87ce8b84fa28f3db91869d7fed616872a8cf1695",
+        "time": 1797339589
+      },
+      {
+        "tag": "v0.2",
+        "hash": "72676abfc9bb97dae2dc9d4b6adf517f536ee68c",
+        "time": 1797336845
+      },
+      {
+        "tag": "v0.1",
+        "hash": "ec7a8d10b6fac96562eb20e02299114e69b010a6",
+        "time": 1797305181
+      }
+    ],
+    "commit": {
+      "hash": "fd5727e79e736945bbed1e27d4c32ed8b87cd443",
+      "time": 1797346470
+    }
+  }
+}

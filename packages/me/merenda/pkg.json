@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.37.0",
+      "version": "0.37.1",
       "requires": [
         {
           "name": "nim",
@@ -188,14 +188,6 @@
           }
         },
         {
-          "name": "https://github.com/Araq/iconbundler",
-          "str": "any version",
-          "ver": {
-            "kind": "verAny",
-            "ver": ""
-          }
-        },
-        {
           "name": "libbacktrace",
           "str": "any version",
           "ver": {
@@ -243,6 +235,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.37.1",
+        "hash": "b1ad3438ea2de49bec671f8d7e018392fbc0dd8d",
+        "time": 1797378151
+      },
       {
         "tag": "v0.37.0",
         "hash": "5af849098950178ae7ca25306f0b09a1fb23c90b",
@@ -775,8 +772,8 @@
       }
     ],
     "commit": {
-      "hash": "5af849098950178ae7ca25306f0b09a1fb23c90b",
-      "time": 1797360893
+      "hash": "3e721dd95c1e8498d1a00ad0916db3c4d609346f",
+      "time": 1797420482
     }
   }
 }
