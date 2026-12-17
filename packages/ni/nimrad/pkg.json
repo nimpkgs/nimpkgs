@@ -16,7 +16,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.11.0",
+      "version": "0.11.1",
       "requires": [
         {
           "name": "nim",
@@ -28,7 +28,7 @@
         },
         {
           "name": "nimvcl",
-          "str": ">= 0.8.2 & < 0.9.0",
+          "str": ">= 0.8.4 & < 0.9.0",
           "ver": {
             "kind": "verIntersect",
             "ver": ""
@@ -42,6 +42,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.11.1",
+        "hash": "0f7b84c4c0ba49296fe34c28c4cb10533b0c5575",
+        "time": 1797424908
+      },
       {
         "tag": "v0.11.0",
         "hash": "32db4edbab56e6a037aa4ae7e787936cc35efa12",
@@ -194,8 +199,8 @@
       }
     ],
     "commit": {
-      "hash": "4749cf07c663bf210135a3da1d81c8725a0fb8b3",
-      "time": 1797418665
+      "hash": "1f93c17865f7087c73a1e0e7f3c5285abec940f8",
+      "time": 1797483116
     }
   }
 }

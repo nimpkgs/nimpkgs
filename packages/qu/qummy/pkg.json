@@ -14,7 +14,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.14.0",
+      "version": "0.14.1",
       "requires": [
         {
           "name": "nim",
@@ -25,8 +25,8 @@
           }
         },
         {
-          "name": "zippy",
-          "str": "#e41dfa36a19d739a2be7493211decadbe451031d",
+          "name": "qippy",
+          "str": "#2e9110652dea36ac2f4b7e111e152e3150ef3848",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -53,6 +53,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "0.14.1",
+        "hash": "cdfbd3e3e03a32e558394221a6091e6b579c7153",
+        "time": 1797434613
+      },
       {
         "tag": "0.14.0",
         "hash": "ff88e3ea0ca3f4e0a8e404d8ee970e5840c86aa7",
@@ -330,8 +335,8 @@
       }
     ],
     "commit": {
-      "hash": "c020e20cc51963a0ce15036638abfed5e57599d4",
-      "time": 1797314250
+      "hash": "cdfbd3e3e03a32e558394221a6091e6b579c7153",
+      "time": 1797434613
     }
   }
 }

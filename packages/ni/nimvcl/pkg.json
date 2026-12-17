@@ -16,7 +16,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.8.3",
+      "version": "0.8.5",
       "requires": [
         {
           "name": "nim",
@@ -28,10 +28,10 @@
         },
         {
           "name": "https://github.com/nim-lang/sdl3",
-          "str": ">= 1.1",
+          "str": ">= 1.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.1"
+            "ver": "1.2"
           }
         }
       ],
@@ -39,6 +39,16 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v0.8.5",
+        "hash": "24bf2a960ef7b33ee972ff3768456033b640bbb2",
+        "time": 1797473460
+      },
+      {
+        "tag": "v0.8.4",
+        "hash": "27b81cebb21b7f873869089658f1edfa224d4e5a",
+        "time": 1797421391
+      },
       {
         "tag": "v0.8.3",
         "hash": "6804124d8663d62a9dd391abb820cc50634070a7",
@@ -161,8 +171,8 @@
       }
     ],
     "commit": {
-      "hash": "6804124d8663d62a9dd391abb820cc50634070a7",
-      "time": 1797410772
+      "hash": "ea2cb550ecdbd4983ef8001b6d9caeb4f0ddd0ac",
+      "time": 1797482593
     }
   }
 }

@@ -23,14 +23,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.10",
+      "version": "0.3.12",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.10",
+          "str": ">= 2.2.12",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.10"
+            "ver": "2.2.12"
           }
         },
         {
@@ -42,19 +42,11 @@
           }
         },
         {
-          "name": "kapsis",
-          "str": ">= 0.4.10",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.4.10"
-          }
-        },
-        {
           "name": "threading",
-          "str": ">= 0.2.0",
+          "str": ">= 0.3.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.0"
+            "ver": "0.3.0"
           }
         },
         {
@@ -67,34 +59,34 @@
         },
         {
           "name": "openparser",
-          "str": ">= 0.3.8",
+          "str": ">= 0.4.8",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.3.8"
+            "ver": "0.4.8"
           }
         },
         {
           "name": "sweetsyntax",
-          "str": ">= 0.2.1",
+          "str": ">= 0.2.5",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.1"
+            "ver": "0.2.5"
           }
         },
         {
           "name": "datpkgr",
-          "str": ">= 0.1.11",
+          "str": "#head",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.1.11"
+            "kind": "verSpecial",
+            "ver": ""
           }
         },
         {
           "name": "flysystem",
-          "str": ">= 0.2.2",
+          "str": ">= 0.2.3",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.2"
+            "ver": "0.2.3"
           }
         }
       ],
@@ -105,6 +97,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.3.12",
+        "hash": "056d6fa3ffff03012e24190ba1fa1c5951db4753",
+        "time": 1797431373
+      },
       {
         "tag": "0.3.10",
         "hash": "00cf91bebb6495e41689229012a733dec9b98011",
@@ -257,8 +254,8 @@
       }
     ],
     "commit": {
-      "hash": "080ff818613d48a3bf783a9b3947f832cc5c0641",
-      "time": 1796997727
+      "hash": "056d6fa3ffff03012e24190ba1fa1c5951db4753",
+      "time": 1797431373
     }
   }
 }
