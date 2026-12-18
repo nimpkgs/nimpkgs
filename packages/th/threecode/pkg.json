@@ -15,7 +15,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.9.1",
+      "version": "0.9.2",
       "requires": [
         {
           "name": "nim",
@@ -59,10 +59,10 @@
         },
         {
           "name": "sandwall",
-          "str": ">= 0.5.30",
+          "str": ">= 0.5.36",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.5.30"
+            "ver": "0.5.36"
           }
         },
         {
@@ -97,6 +97,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.9.2",
+        "hash": "1d63ab2143e919fc084fea7e22e17574f8743d84",
+        "time": 1797534191
+      },
       {
         "tag": "0.9.1",
         "hash": "717f247ff7958a7105fc4ad39f6c6e41902976d1",
@@ -259,8 +264,8 @@
       }
     ],
     "commit": {
-      "hash": "717f247ff7958a7105fc4ad39f6c6e41902976d1",
-      "time": 1797423104
+      "hash": "1d63ab2143e919fc084fea7e22e17574f8743d84",
+      "time": 1797534191
     }
   }
 }

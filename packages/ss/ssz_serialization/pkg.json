@@ -33,10 +33,18 @@
         },
         {
           "name": "json_serialization",
-          "str": "any version",
+          "str": ">= 0.5.1",
           "ver": {
-            "kind": "verAny",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.5.1"
+          }
+        },
+        {
+          "name": "faststreams",
+          "str": ">= 0.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.6.0"
           }
         },
         {
@@ -108,8 +116,8 @@
       "srcDir": ""
     },
     "commit": {
-      "hash": "8ca75a751ff2410d03e057e060c9b9f0fe9595e9",
-      "time": 1797071183
+      "hash": "2a1c031883bc18c7c7b621bb493900b9072815b8",
+      "time": 1797517233
     }
   }
 }

@@ -22,26 +22,31 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.0",
+      "version": "1.0.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.10",
+          "str": ">= 2.2.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.10"
+            "ver": "2.2.4"
           }
         }
       ],
-      "bin": [
-        "nimql"
-      ],
-      "srcDir": "src"
+      "bin": [],
+      "srcDir": ""
     },
     "hasBin": true,
+    "versions": [
+      {
+        "tag": "v1.0.0",
+        "hash": "3d1428fba354a64dfa31970455d1c575ff2d7e6e",
+        "time": 1797542474
+      }
+    ],
     "commit": {
-      "hash": "c7319729a8bae2b907dbc22817587837d892b290",
-      "time": 1791705638
+      "hash": "3d1428fba354a64dfa31970455d1c575ff2d7e6e",
+      "time": 1797542474
     }
   }
 }
