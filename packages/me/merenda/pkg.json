@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.38.1",
+      "version": "0.38.4",
       "requires": [
         {
           "name": "nim",
@@ -68,19 +68,19 @@
           }
         },
         {
-          "name": "https://github.com/elcritch/figdraw",
-          "str": ">= 0.54.0",
+          "name": "https://github.com/elcritch/figdraw#fed75121511492f270feff5fb6f8548b7e650cba",
+          "str": "",
           "ver": {
-            "kind": "verEqLater",
-            "ver": "0.54.0"
+            "kind": "verEq",
+            "ver": ""
           }
         },
         {
           "name": "https://github.com/nimbase/harfnim",
-          "str": ">= 0.3.6",
+          "str": ">= 0.4.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.3.6"
+            "ver": "0.4.0"
           }
         },
         {
@@ -226,6 +226,14 @@
             "kind": "verEqLater",
             "ver": "0.14.5"
           }
+        },
+        {
+          "name": "https://github.com/elcritch/ACPort",
+          "str": "#devel",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
         }
       ],
       "bin": [
@@ -235,6 +243,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.38.4",
+        "hash": "90ef4809a400eb94c1d0f3818590af3dff3efcf8",
+        "time": 1797637832
+      },
       {
         "tag": "v0.38.1",
         "hash": "884a9b9c6b7f7b3a7bc1886b32d19d25fb8a07ed",
@@ -782,8 +795,8 @@
       }
     ],
     "commit": {
-      "hash": "8f6885b8bbdb3d8787d7b9834e08a3d7abeebdae",
-      "time": 1797557375
+      "hash": "90ef4809a400eb94c1d0f3818590af3dff3efcf8",
+      "time": 1797637832
     }
   }
 }
