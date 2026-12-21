@@ -13,7 +13,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.2",
+      "version": "0.3.3",
       "requires": [
         {
           "name": "nim",
@@ -25,7 +25,7 @@
         },
         {
           "name": "https://github.com/zystem/nim-bearssl-tls",
-          "str": "#v0.1.3",
+          "str": "#v0.3.23",
           "ver": {
             "kind": "verSpecial",
             "ver": ""
@@ -36,6 +36,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v0.3.3",
+        "hash": "305a7c495239ac0043093737105560dae24c6393",
+        "time": 1797801038
+      },
       {
         "tag": "v0.3.2",
         "hash": "a317a5935c9d2b75e88dad679d78de513b4b0209",
@@ -63,8 +68,8 @@
       }
     ],
     "commit": {
-      "hash": "f81fabf4082f2e43feb06ff1ec110a15860bbc7d",
-      "time": 1797732948
+      "hash": "af74a21428e40f8679b0aec23e9d5d53db6c8122",
+      "time": 1797810667
     }
   }
 }

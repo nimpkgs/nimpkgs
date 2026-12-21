@@ -33,47 +33,18 @@
       ],
       "srcDir": "src"
     },
+    "broken": true,
     "hasBin": true,
     "versions": [
       {
-        "tag": "v0.5.3",
-        "hash": "275ce6cb14efb98ef4217bbce7c580df28ba6cfe",
-        "time": 1797392426
-      },
-      {
-        "tag": "v0.5.2",
-        "hash": "b25ddc1db6e9eb37143cc69d38051ea4be7c9a7f",
-        "time": 1797385448
-      },
-      {
-        "tag": "v0.5.1",
-        "hash": "346f9ee04ec6ef51c4df0b0f97da5cb926b6cf9f",
-        "time": 1797224259
-      },
-      {
-        "tag": "v0.5.0",
-        "hash": "92743db0c8c32215aa76cf5b16603b5b18cea7ce",
-        "time": 1797222683
-      },
-      {
-        "tag": "v0.3.1",
-        "hash": "e2f9e6ec7b769b9277a6635b1c6b318b749d0308",
-        "time": 1797073355
-      },
-      {
-        "tag": "v0.3.0",
-        "hash": "e230337a62dd4633b78c2e46cb9e55e99365a3ab",
-        "time": 1797057429
-      },
-      {
-        "tag": "v0.2.0",
-        "hash": "0bee76df4d6ec21c5d5e18beb4b55c49593a2d68",
-        "time": 1797050762
+        "tag": "v0.1.0",
+        "hash": "3bcaf75e4e8d6d168e824133e13ebe2c1785ba5a",
+        "time": 1797817496
       }
     ],
     "commit": {
-      "hash": "e5b6fa89009e93af859e364f3f3c17ec56f7d9b4",
-      "time": 1797549611
+      "hash": "3bcaf75e4e8d6d168e824133e13ebe2c1785ba5a",
+      "time": 1797817496
     }
   }
 }

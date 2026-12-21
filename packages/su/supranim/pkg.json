@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.1.13",
+      "version": "0.1.14",
       "requires": [
         {
           "name": "nim",
@@ -29,10 +29,10 @@
         },
         {
           "name": "threading",
-          "str": ">= 0.2.1",
+          "str": ">= 0.3.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.1"
+            "ver": "0.3.0"
           }
         },
         {
@@ -45,10 +45,10 @@
         },
         {
           "name": "kapsis",
-          "str": ">= 0.4.0",
+          "str": ">= 0.5.1",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.4.0"
+            "ver": "0.5.1"
           }
         },
         {
@@ -121,6 +121,11 @@
     },
     "versions": [
       {
+        "tag": "0.1.14",
+        "hash": "8be5e7dcbf5aabb0d0c59e3e774ded2789f3617c",
+        "time": 1797776081
+      },
+      {
         "tag": "0.1.13",
         "hash": "77e44fe28473193e3258ed89ad9f36cbc520e90c",
         "time": 1792972184
@@ -147,8 +152,8 @@
       }
     ],
     "commit": {
-      "hash": "d5d3cebe95ceb2d401b24f2d8404a96966f0b19e",
-      "time": 1795620456
+      "hash": "79569048307b9e20a60a5b655b77a61e42c6fa23",
+      "time": 1797777703
     }
   }
 }

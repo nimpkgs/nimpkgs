@@ -11,7 +11,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.2.3",
+      "version": "0.3.1",
       "requires": [
         {
           "name": "sysrandom",
@@ -26,6 +26,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "0.3.1",
+        "hash": "b0d26e7c333595dc0b25f834aca4cfa9838d00c1",
+        "time": 1797754071
+      },
       {
         "tag": "0.2.3",
         "hash": "48f0d9a63276efcf5921cd6b89230b7b064dbef7",
@@ -68,8 +73,8 @@
       }
     ],
     "commit": {
-      "hash": "c3cd8bd208412f6d5a3283db0510fac0e35704dc",
-      "time": 1777908067
+      "hash": "8ec0f0f29e097c7d5ce1788637f40395779853c8",
+      "time": 1797755020
     }
   }
 }
