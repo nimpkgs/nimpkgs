@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.0",
+      "version": "0.4.0",
       "requires": [
         {
           "name": "nim",
@@ -44,14 +44,6 @@
           }
         },
         {
-          "name": "taskpools",
-          "str": "any version",
-          "ver": {
-            "kind": "verAny",
-            "ver": ""
-          }
-        },
-        {
           "name": "cbor_serialization",
           "str": "0.3.0",
           "ver": {
@@ -64,6 +56,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.4.0-rc.0",
+        "hash": "7dd42d2fad705e9334157c04cb16140109c8091c",
+        "time": 1797872342
+      },
       {
         "tag": "v0.3.1-rc.0",
         "hash": "07ee8e1d6500762bab290465457a8d23559de546",
@@ -156,8 +153,8 @@
       }
     ],
     "commit": {
-      "hash": "5a37a6642fc1309ca3b3e75719d9e869e3a4692f",
-      "time": 1797009995
+      "hash": "7dd42d2fad705e9334157c04cb16140109c8091c",
+      "time": 1797872342
     }
   }
 }

@@ -1,0 +1,128 @@
+{
+  "name": "boringssl",
+  "url": "https://github.com/vacp2p/nim-boringssl",
+  "method": "git",
+  "description": "Nim ffi bindings for boringssl",
+  "license": "MIT",
+  "web": "https://github.com/vacp2p/nim-boringssl",
+  "tags": [
+    "boringssl",
+    "crypto",
+    "ssl",
+    "tls",
+    "wrapper"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.0.18",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": ""
+    },
+    "versions": [
+      {
+        "tag": "v0.0.18",
+        "hash": "beaa95d71cbda430c0906871eaacbf43e7170406",
+        "time": 1797886031
+      },
+      {
+        "tag": "v0.0.17",
+        "hash": "f01306e54d9cc6d5c61c937a58bc804a762e1571",
+        "time": 1796091016
+      },
+      {
+        "tag": "v0.0.16",
+        "hash": "c3161dc2bda0bb6ca63a8b3b63a22889fd4b58e6",
+        "time": 1794941190
+      },
+      {
+        "tag": "v0.0.15",
+        "hash": "c8d9c125df334e82249869788e533acf4bad3c9a",
+        "time": 1794928590
+      },
+      {
+        "tag": "v0.0.14",
+        "hash": "a57b97f5ba45353a1a38c81b4f5e6f537469a63e",
+        "time": 1792597493
+      },
+      {
+        "tag": "v0.0.13",
+        "hash": "fbf9c2762241be3f004d45b9a32b7bfd6ea136a8",
+        "time": 1789512702
+      },
+      {
+        "tag": "v0.0.12",
+        "hash": "bf0272b328ae0c995e0fccb3b323b4e2042bfa0b",
+        "time": 1788992988
+      },
+      {
+        "tag": "v0.0.11",
+        "hash": "346429e4cda48e775f2d1eb3ccb8757edf4f3648",
+        "time": 1787264215
+      },
+      {
+        "tag": "v0.0.10",
+        "hash": "084f2c8994137a72655b72745936a05949c768cc",
+        "time": 1781706117
+      },
+      {
+        "tag": "v0.0.9",
+        "hash": "c56a36af2fd0942e574a2712f44e50a067d042d9",
+        "time": 1781703571
+      },
+      {
+        "tag": "v0.0.8",
+        "hash": "e77caabae78fbc9aa5b78a0a521181b077c82571",
+        "time": 1780344097
+      },
+      {
+        "tag": "v0.0.7",
+        "hash": "e7aefd8714f60ab30f0835d6f6dd90bd62114152",
+        "time": 1779937212
+      },
+      {
+        "tag": "v0.0.6",
+        "hash": "cca957c125d62ee0cf65fa2f161eafeb80b956d4",
+        "time": 1779106854
+      },
+      {
+        "tag": "v0.0.5",
+        "hash": "03bd48b54bc2bdc12d8c1bd9c95a32951f2c5962",
+        "time": 1778526701
+      },
+      {
+        "tag": "v0.0.4",
+        "hash": "1c91a4a2579123597df43bbdea70cc575957bdea",
+        "time": 1778073423
+      },
+      {
+        "tag": "v0.0.3",
+        "hash": "f8111056182cf6abd9e35de77a919e873ef94652",
+        "time": 1778016143
+      },
+      {
+        "tag": "v0.0.2",
+        "hash": "2bf3b96cbaafda91409893508fb3f95be883b5a8",
+        "time": 1778006842
+      },
+      {
+        "tag": "v0.0.1",
+        "hash": "a845117affd7a1663aee83a83ef2a9fe91d21171",
+        "time": 1778003578
+      }
+    ],
+    "commit": {
+      "hash": "beaa95d71cbda430c0906871eaacbf43e7170406",
+      "time": 1797886031
+    }
+  }
+}

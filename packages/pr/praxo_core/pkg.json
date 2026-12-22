@@ -16,6 +16,11 @@
     "broken": true,
     "versions": [
       {
+        "tag": "v0.19.0",
+        "hash": "4dde1110cf7439ac9ea816cf852dbb28a88eba8a",
+        "time": 1797844721
+      },
+      {
         "tag": "v0.18.0",
         "hash": "8cadb9847b6be4e9c48e6800e8df51c74726f377",
         "time": 1797798787
@@ -87,8 +92,8 @@
       }
     ],
     "commit": {
-      "hash": "8cadb9847b6be4e9c48e6800e8df51c74726f377",
-      "time": 1797798787
+      "hash": "4dde1110cf7439ac9ea816cf852dbb28a88eba8a",
+      "time": 1797844721
     }
   }
 }

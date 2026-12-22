@@ -1,0 +1,42 @@
+{
+  "name": "fig",
+  "url": "https://github.com/clab-lang/fig",
+  "method": "git",
+  "description": "Native 2D development library for Nim with UI and GPU compute.",
+  "license": "MIT",
+  "tags": [
+    "graphics",
+    "2d",
+    "game",
+    "sdl3",
+    "gpu"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.4.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.4.0",
+        "hash": "41fc125353f13168464c5c399e2e1b9f36542b55",
+        "time": 1797803382
+      }
+    ],
+    "commit": {
+      "hash": "41fc125353f13168464c5c399e2e1b9f36542b55",
+      "time": 1797803382
+    }
+  }
+}

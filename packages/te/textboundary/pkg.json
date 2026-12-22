@@ -1,0 +1,42 @@
+{
+  "name": "textboundary",
+  "url": "https://github.com/poyeshsoftware/textboundary",
+  "method": "git",
+  "description": "Incremental UTF-8 diagnostics with byte offsets, bounded error samples and line-ending statistics",
+  "license": "MIT",
+  "web": "https://github.com/poyeshsoftware/textboundary",
+  "tags": [
+    "utf8",
+    "streaming",
+    "validation",
+    "text"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v1.0.0",
+        "hash": "61e652259b20ed754f85cb177158c59671ddb82f",
+        "time": 1797859629
+      }
+    ],
+    "commit": {
+      "hash": "84e72ab7834d84780083ce80e3436e1b5210e0c2",
+      "time": 1797859776
+    }
+  }
+}

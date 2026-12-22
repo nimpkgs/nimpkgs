@@ -47,7 +47,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.7.12",
+      "version": "0.8.0",
       "requires": [
         {
           "name": "nim",
@@ -59,10 +59,10 @@
         },
         {
           "name": "cligen",
-          "str": ">= 1.11.0",
+          "str": ">= 1.13.1",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.11.0"
+            "ver": "1.13.1"
           }
         }
       ],
@@ -82,6 +82,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.8.0",
+        "hash": "57f49f73493510ace5e886780876ea4f46790a38",
+        "time": 1797882712
+      },
       {
         "tag": "0.7.12",
         "hash": "0c710afc2bc8a776703b9ad1ee106a71cfa5a9c8",
@@ -294,8 +299,8 @@
       }
     ],
     "commit": {
-      "hash": "5fee9a473588512b530d7aa0235ce8f28b7696fb",
-      "time": 1796801344
+      "hash": "57f49f73493510ace5e886780876ea4f46790a38",
+      "time": 1797882712
     }
   }
 }
