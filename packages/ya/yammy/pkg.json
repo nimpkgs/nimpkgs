@@ -1,0 +1,44 @@
+{
+  "name": "yammy",
+  "url": "https://github.com/pietroppeter/yammy",
+  "method": "git",
+  "description": "sweet typed yaml dialect without hell: yaml straight into your Nim types (jsony style)",
+  "license": "MIT",
+  "web": "https://pietroppeter.github.io/yammy/",
+  "tags": [
+    "yaml",
+    "parser",
+    "serialization",
+    "jsony",
+    "front-matter",
+    "config"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "5bffe008d743b9ba2019262037c484cad104108f",
+        "time": 1797917253
+      }
+    ],
+    "commit": {
+      "hash": "36f1d71163187f4205492c840ef3741b03f8f5eb",
+      "time": 1797965417
+    }
+  }
+}

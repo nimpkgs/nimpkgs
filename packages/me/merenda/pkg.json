@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.38.9",
+      "version": "0.39.1",
       "requires": [
         {
           "name": "nim",
@@ -156,14 +156,6 @@
           }
         },
         {
-          "name": "faststreams",
-          "str": ">= 0.5.1",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.5.1"
-          }
-        },
-        {
           "name": "https://github.com/elcritch/matter",
           "str": ">= 0.6.2",
           "ver": {
@@ -173,10 +165,10 @@
         },
         {
           "name": "reni",
-          "str": "#fbf085a",
+          "str": ">= 0.5.0",
           "ver": {
-            "kind": "verSpecial",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.5.0"
           }
         },
         {
@@ -204,14 +196,6 @@
           }
         },
         {
-          "name": "https://github.com/elcritch/dmon-nim",
-          "str": ">= 0.5.2",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.5.2"
-          }
-        },
-        {
           "name": "stylus",
           "str": "0.1.5",
           "ver": {
@@ -221,10 +205,10 @@
         },
         {
           "name": "https://github.com/elcritch/binny",
-          "str": ">= 0.14.8",
+          "str": ">= 0.14.9",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.14.8"
+            "ver": "0.14.9"
           }
         }
       ],
@@ -233,6 +217,16 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.39.1",
+        "hash": "dedb750deee18405977eb63337f1ce826eca0ad0",
+        "time": 1797971810
+      },
+      {
+        "tag": "v0.39.0",
+        "hash": "59b147771c0e87ccfae61d68a16119be42a0d612",
+        "time": 1797958191
+      },
       {
         "tag": "v0.38.9",
         "hash": "0121700c19e6a346b8ea50550a262e2957a35ef2",
@@ -805,8 +799,8 @@
       }
     ],
     "commit": {
-      "hash": "0121700c19e6a346b8ea50550a262e2957a35ef2",
-      "time": 1797900395
+      "hash": "dedb750deee18405977eb63337f1ce826eca0ad0",
+      "time": 1797971810
     }
   }
 }

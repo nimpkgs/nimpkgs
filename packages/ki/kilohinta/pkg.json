@@ -1,0 +1,41 @@
+{
+  "name": "kilohinta",
+  "url": "https://github.com/kahvitarjous/kilohinta-nim",
+  "method": "git",
+  "description": "Compare grocery offers by price per kilo (EUR/kg): parse Finnish prices and pack weights, rank offers cheapest first",
+  "license": "MIT",
+  "web": "https://kahvitarjous.com/kahvin-kilohinta/",
+  "tags": [
+    "utility",
+    "calculator",
+    "price"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "."
+    },
+    "versions": [
+      {
+        "tag": "v1.0.0",
+        "hash": "b0ac83bdaa8f5445fc0670cd15ecda842dc1bf35",
+        "time": 1797917634
+      }
+    ],
+    "commit": {
+      "hash": "b0ac83bdaa8f5445fc0670cd15ecda842dc1bf35",
+      "time": 1797917634
+    }
+  }
+}

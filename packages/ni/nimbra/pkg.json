@@ -1,0 +1,43 @@
+{
+  "name": "nimbra",
+  "url": "https://github.com/Undeadguy0/Nimbra",
+  "method": "git",
+  "description": "A CLI framework inspired by Go-Cobra",
+  "license": "MIT",
+  "web": "https://github.com/Undeadguy0/Nimbra",
+  "tags": [
+    "cli",
+    "command-line",
+    "framework",
+    "cobra"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.10"
+          }
+        },
+        {
+          "name": "results",
+          "str": "any version",
+          "ver": {
+            "kind": "verAny",
+            "ver": ""
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "4893d3f6053560ca4a89c3427f89fb406cabe9e3",
+      "time": 1797880533
+    }
+  }
+}

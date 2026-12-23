@@ -10,7 +10,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.13.0",
+      "version": "0.14.0",
       "requires": [
         {
           "name": "nim",
@@ -62,10 +62,10 @@
         },
         {
           "name": "https://github.com/vacp2p/nim-boringssl",
-          "str": ">= 0.0.11",
+          "str": ">= 0.0.17",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.0.11"
+            "ver": "0.0.17"
           }
         }
       ],
@@ -73,6 +73,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.14.0",
+        "hash": "c2c9a969e8100e1959b47c42078b2c1005489b14",
+        "time": 1797963546
+      },
       {
         "tag": "v0.13.0",
         "hash": "e20f04505d5d3d72956341ce9ef21a2ff904fcb0",
@@ -220,8 +225,8 @@
       }
     ],
     "commit": {
-      "hash": "a37309db340a658999026c22b2f6640789a6380e",
-      "time": 1797867470
+      "hash": "c2c9a969e8100e1959b47c42078b2c1005489b14",
+      "time": 1797963546
     }
   }
 }

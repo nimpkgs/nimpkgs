@@ -1,0 +1,75 @@
+{
+  "name": "nimaki",
+  "url": "https://github.com/pietroppeter/nimaki",
+  "method": "git",
+  "description": "Mermaid text to SVG diagrams in Nim, native and JavaScript: a port of Pele, identical to it byte for byte",
+  "license": "MIT",
+  "web": "https://pietroppeter.github.io/nimaki/",
+  "tags": [
+    "mermaid",
+    "diagram",
+    "svg",
+    "renderer",
+    "javascript",
+    "library"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.4.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.4",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.4"
+          }
+        },
+        {
+          "name": "regex",
+          "str": ">= 0.27.0 & < 0.28.0",
+          "ver": {
+            "kind": "verIntersect",
+            "ver": ""
+          }
+        },
+        {
+          "name": "unicodedb",
+          "str": ">= 0.14.1 & < 0.15.0",
+          "ver": {
+            "kind": "verIntersect",
+            "ver": ""
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.4.0",
+        "hash": "a5e6ce69459b09a43db644d09d9d2948db3e8d56",
+        "time": 1797943189
+      },
+      {
+        "tag": "v0.3.0",
+        "hash": "e75360174c286d8809190185265b43ef763a62ec",
+        "time": 1797917264
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "af276b75b7bf395d27578426efb4fef5be230a7d",
+        "time": 1794749858
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "21ba604facf33e032e1a1f00692c9363802176b9",
+        "time": 1794728290
+      }
+    ],
+    "commit": {
+      "hash": "a5e6ce69459b09a43db644d09d9d2948db3e8d56",
+      "time": 1797943189
+    }
+  }
+}
