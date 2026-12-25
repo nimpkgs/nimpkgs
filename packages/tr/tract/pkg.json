@@ -1,0 +1,55 @@
+{
+  "name": "tract",
+  "url": "https://github.com/bung87/tract",
+  "method": "git",
+  "description": "Nim port of tract: a tiny, no-nonsense, self-contained neural network inference engine (ONNX)",
+  "license": "MIT or Apache-2.0",
+  "web": "https://github.com/bung87/tract",
+  "tags": [
+    "deep-learning",
+    "inference-engine",
+    "onnx",
+    "runtime"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.3.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [
+        "tract"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.3.0",
+        "hash": "22469a5550f96ad676d3e662c138e89d66f1c1f8",
+        "time": 1798121093
+      },
+      {
+        "tag": "v0.2.0",
+        "hash": "f09ab9d78cada1b1f3c531ece197a684f2e34011",
+        "time": 1798010772
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "f710631487b313b7f0486bc8a33aa21a5f991c93",
+        "time": 1797850665
+      }
+    ],
+    "commit": {
+      "hash": "0a052842efc95b681e059b962703901d8746e5ae",
+      "time": 1798154899
+    }
+  }
+}

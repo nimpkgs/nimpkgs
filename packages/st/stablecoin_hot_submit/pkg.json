@@ -1,0 +1,43 @@
+{
+  "name": "stablecoin_hot_submit",
+  "url": "https://github.com/payzum-hq/nim-stablecoin-hot-submit",
+  "method": "git",
+  "description": "Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.",
+  "license": "MIT",
+  "web": "https://stablecoin.hot",
+  "tags": [
+    "stablecoin",
+    "directory",
+    "payments",
+    "submit",
+    "sdk"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "d2bd399effbc548341731ba726bcdcbe2c9830da",
+        "time": 1798102809
+      }
+    ],
+    "commit": {
+      "hash": "d2bd399effbc548341731ba726bcdcbe2c9830da",
+      "time": 1798102809
+    }
+  }
+}

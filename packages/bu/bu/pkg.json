@@ -30,7 +30,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.19.2",
+      "version": "0.19.3",
       "requires": [
         {
           "name": "nim",
@@ -42,10 +42,10 @@
         },
         {
           "name": "cligen",
-          "str": ">= 1.12.0",
+          "str": ">= 1.13.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.12.0"
+            "ver": "1.13.2"
           }
         },
         {
@@ -58,10 +58,10 @@
         },
         {
           "name": "nio",
-          "str": ">= 0.7.12",
+          "str": ">= 0.8.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.7.12"
+            "ver": "0.8.0"
           }
         },
         {
@@ -89,6 +89,7 @@
         "tw",
         "okpaths",
         "wgt",
+        "cns",
         "stripe",
         "fread",
         "memlat",
@@ -161,6 +162,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.19.3",
+        "hash": "2a76c91a91e0070ad0b503db93d90ad02b752af1",
+        "time": 1798112976
+      },
       {
         "tag": "0.19.2",
         "hash": "c5b3d14fb2fae8d99e8b904acfb099cde2cd99dd",
@@ -558,8 +564,8 @@
       }
     ],
     "commit": {
-      "hash": "cc3de82ffa6739412d2b6d7c4dc920574251e725",
-      "time": 1798063682
+      "hash": "bfc57448c0ae8d960b457fd15d817ac7d757b1d3",
+      "time": 1798126982
     }
   }
 }
