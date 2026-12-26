@@ -52,6 +52,7 @@
     "commit": {
       "hash": "78ed063650e20502eaeae9e4264e0ab34208f5c7",
       "time": 1737752020
-    }
+    },
+    "status": "Unreachable"
   }
 }

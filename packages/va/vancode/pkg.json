@@ -19,7 +19,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.4.0",
+      "version": "0.5.0",
       "requires": [
         {
           "name": "nim",
@@ -46,38 +46,6 @@
           }
         },
         {
-          "name": "flysystem",
-          "str": ">= 0.2.3",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.2.3"
-          }
-        },
-        {
-          "name": "checksums",
-          "str": ">= 0.2.2",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.2.2"
-          }
-        },
-        {
-          "name": "semver",
-          "str": ">= 1.2.3",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "1.2.3"
-          }
-        },
-        {
-          "name": "threading",
-          "str": ">= 0.1.0",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.1.0"
-          }
-        },
-        {
           "name": "dynasm",
           "str": ">= 0.1.0",
           "ver": {
@@ -90,6 +58,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "0.5.0",
+        "hash": "33a5e705857b7d6f74210a7ea4113dfa90fa8b5d",
+        "time": 1798210526
+      },
       {
         "tag": "0.4.0",
         "hash": "90c83cc63b995b57ca564180166abda3042b36b0",
@@ -152,8 +125,8 @@
       }
     ],
     "commit": {
-      "hash": "d026bf1a193e8bfcb5dab4b76e4a06b09545b8ce",
-      "time": 1798134908
+      "hash": "33a5e705857b7d6f74210a7ea4113dfa90fa8b5d",
+      "time": 1798210526
     }
   }
 }

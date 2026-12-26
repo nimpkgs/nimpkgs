@@ -1,0 +1,54 @@
+{
+  "name": "nimarray",
+  "url": "https://github.com/pietroppeter/nimarray",
+  "method": "git",
+  "description": "An array for Nim and Nimony: the functions of the Array API standard, with NumPy's values",
+  "license": "MIT",
+  "web": "https://pietroppeter.github.io/nimarray/",
+  "tags": [
+    "array",
+    "tensor",
+    "numpy",
+    "scientific",
+    "nimony",
+    "library"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.2",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.4.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.4.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.2",
+        "hash": "492c8a02dcbaeedd7500d05163c879910b796b69",
+        "time": 1798217369
+      },
+      {
+        "tag": "v0.1.1",
+        "hash": "c0d3a40541c087194569ea87c50c10ec8d2d9438",
+        "time": 1798200983
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "a89b40ed1dac3c512f83ec3166d0d7f381988c7a",
+        "time": 1798187145
+      }
+    ],
+    "commit": {
+      "hash": "3299c5a9ec726c2baa955d34b9c716ed2b07b0a8",
+      "time": 1798262747
+    }
+  }
+}
