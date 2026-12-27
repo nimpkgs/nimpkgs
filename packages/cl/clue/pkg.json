@@ -23,7 +23,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.12",
+      "version": "0.3.14",
       "requires": [
         {
           "name": "nim",
@@ -51,10 +51,10 @@
         },
         {
           "name": "boogie",
-          "str": ">= 0.2.1",
+          "str": ">= 0.2.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.1"
+            "ver": "0.2.2"
           }
         },
         {
@@ -97,6 +97,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.3.14",
+        "hash": "39009faa00938a3bef566629ebc41ded3243461a",
+        "time": 1798301116
+      },
       {
         "tag": "0.3.12",
         "hash": "056d6fa3ffff03012e24190ba1fa1c5951db4753",
@@ -254,8 +259,8 @@
       }
     ],
     "commit": {
-      "hash": "73e4fb7a573539a03ff35f4b1fec8a1b39c0cb0c",
-      "time": 1797793039
+      "hash": "39009faa00938a3bef566629ebc41ded3243461a",
+      "time": 1798301116
     }
   }
 }

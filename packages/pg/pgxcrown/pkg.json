@@ -12,7 +12,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.33.1",
+      "version": "0.34.0",
       "requires": [
         {
           "name": "nim",
@@ -24,12 +24,17 @@
         }
       ],
       "bin": [
-        "pgxcrown/pgxtool"
+        "pgxcrown/tool/pgxtool"
       ],
       "srcDir": "src"
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.34.0",
+        "hash": "ae0b3f1fb7c692f67f4ed9248ce2398504f45cf0",
+        "time": 1798340262
+      },
       {
         "tag": "v0.33.1",
         "hash": "f78932ab42afb565c59b660703290be31a3fdd0d",
@@ -632,8 +637,8 @@
       }
     ],
     "commit": {
-      "hash": "f78932ab42afb565c59b660703290be31a3fdd0d",
-      "time": 1797565131
+      "hash": "ae0b3f1fb7c692f67f4ed9248ce2398504f45cf0",
+      "time": 1798340262
     }
   }
 }

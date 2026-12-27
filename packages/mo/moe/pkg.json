@@ -15,46 +15,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.4.0",
+      "version": "0.5.0",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.0.10",
+          "str": ">= 2.2.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.0.10"
-          }
-        },
-        {
-          "name": "ncurses",
-          "str": ">= 1.0.2",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "1.0.2"
-          }
-        },
-        {
-          "name": "unicodedb",
-          "str": ">= 0.13.2",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.13.2"
-          }
-        },
-        {
-          "name": "parsetoml",
-          "str": ">= 0.7.1",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.7.1"
-          }
-        },
-        {
-          "name": "regex",
-          "str": ">= 0.26.3",
-          "ver": {
-            "kind": "verEqLater",
-            "ver": "0.26.3"
+            "ver": "2.2.4"
           }
         },
         {
@@ -66,19 +34,27 @@
           }
         },
         {
-          "name": "jsony",
-          "str": ">= 1.1.5",
+          "name": "celina",
+          "str": ">= 0.19.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "1.1.5"
+            "ver": "0.19.0"
+          }
+        },
+        {
+          "name": "parsetoml",
+          "str": ">= 0.7.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.7.1"
           }
         },
         {
           "name": "chronos",
-          "str": ">= 4.2.0",
+          "str": ">= 4.2.2",
           "ver": {
             "kind": "verEqLater",
-            "ver": "4.2.0"
+            "ver": "4.2.2"
           }
         },
         {
@@ -87,6 +63,38 @@
           "ver": {
             "kind": "verEqLater",
             "ver": "0.2.0"
+          }
+        },
+        {
+          "name": "editorconfig",
+          "str": ">= 0.1.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.1.1"
+          }
+        },
+        {
+          "name": "regex",
+          "str": ">= 0.26.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.26.1"
+          }
+        },
+        {
+          "name": "jsony",
+          "str": ">= 1.1.6",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.1.6"
+          }
+        },
+        {
+          "name": "shirabe",
+          "str": ">= 0.3.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.3.0"
           }
         }
       ],
@@ -97,6 +105,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.5.0",
+        "hash": "f49b053e2072a8b4415eef98659e069202b48b00",
+        "time": 1798303463
+      },
       {
         "tag": "v0.4.0",
         "hash": "77f29d251d5b5f38af85b3d386fbf4a7674ff890",
@@ -314,8 +327,8 @@
       }
     ],
     "commit": {
-      "hash": "d9a09362d55b9a39154680d6a5c8bde88e3ff8f8",
-      "time": 1798191461
+      "hash": "c6437de434777f2c6824778c2275b6019fe4b441",
+      "time": 1798320177
     }
   }
 }

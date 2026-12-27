@@ -14,7 +14,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "2.0.0",
+      "version": "2.2.0",
       "requires": [
         {
           "name": "nim",
@@ -49,6 +49,14 @@
           }
         },
         {
+          "name": "metrics",
+          "str": ">= 0.2.3",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.2.3"
+          }
+        },
+        {
           "name": "https://github.com/ire4ever1190/casserole",
           "str": ">= 0.3.0",
           "ver": {
@@ -69,6 +77,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "2.2.0",
+        "hash": "9da46859e53fa14d0ec218268622fd47f7bc6f81",
+        "time": 1798343783
+      },
       {
         "tag": "2.0.0",
         "hash": "f8c7f5d84c8b54bcd631066fea7734f3a286a723",
@@ -126,8 +139,8 @@
       }
     ],
     "commit": {
-      "hash": "ee8a1b82a1044ae5727ae80e7b97d88c674b6325",
-      "time": 1798021941
+      "hash": "9da46859e53fa14d0ec218268622fd47f7bc6f81",
+      "time": 1798343783
     }
   }
 }
