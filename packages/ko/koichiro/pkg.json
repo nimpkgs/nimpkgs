@@ -42,6 +42,11 @@
     "hasBin": true,
     "versions": [
       {
+        "tag": "v0.6.2",
+        "hash": "5ebd64dddf319614952eb1ca9a319a3df93193d4",
+        "time": 1798436058
+      },
+      {
         "tag": "v0.6.1",
         "hash": "8404d91b28e492e4e00b55e5ff2974d290d8cbb9",
         "time": 1798284910
@@ -163,8 +168,8 @@
       }
     ],
     "commit": {
-      "hash": "f1bcd0f767612ca422dc7083ee62a5284f4635b3",
-      "time": 1798284755
+      "hash": "fa124e6970c0ba8dc70c5edcbc1d375c6745f424",
+      "time": 1798435522
     }
   }
 }

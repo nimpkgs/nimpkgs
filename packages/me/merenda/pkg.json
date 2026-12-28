@@ -17,14 +17,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.40.0",
+      "version": "0.40.2",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.12",
+          "str": ">= 2.4.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.12"
+            "ver": "2.4.4"
           }
         },
         {
@@ -93,10 +93,10 @@
         },
         {
           "name": "https://github.com/elcritch/sigils",
-          "str": "0.43.1",
+          "str": "^= 0.44.1",
           "ver": {
-            "kind": "verEq",
-            "ver": "0.43.1"
+            "kind": "verCaret",
+            "ver": ""
           }
         },
         {
@@ -173,10 +173,10 @@
         },
         {
           "name": "https://github.com/elcritch/terminex",
-          "str": "0.4.3",
+          "str": "0.5.1",
           "ver": {
             "kind": "verEq",
-            "ver": "0.4.3"
+            "ver": "0.5.1"
           }
         },
         {
@@ -205,10 +205,10 @@
         },
         {
           "name": "https://github.com/elcritch/binny",
-          "str": ">= 0.14.9",
+          "str": ">= 0.15.1",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.14.9"
+            "ver": "0.15.1"
           }
         }
       ],
@@ -217,6 +217,16 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.40.2",
+        "hash": "3f049b2b81ffe02c8aea51879d32fe0e50af216f",
+        "time": 1798413069
+      },
+      {
+        "tag": "v0.40.1",
+        "hash": "8692ca06efdeffcae0447735f39ef1bb17da39a6",
+        "time": 1798072346
+      },
       {
         "tag": "v0.40.0",
         "hash": "86f79754363348c71bbc43f2d4a9ad9a30fa2546",
@@ -804,8 +814,8 @@
       }
     ],
     "commit": {
-      "hash": "8692ca06efdeffcae0447735f39ef1bb17da39a6",
-      "time": 1798072346
+      "hash": "3f049b2b81ffe02c8aea51879d32fe0e50af216f",
+      "time": 1798413069
     }
   }
 }
