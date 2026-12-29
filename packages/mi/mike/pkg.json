@@ -14,7 +14,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "2.2.1",
+      "version": "2.4.0",
       "requires": [
         {
           "name": "nim",
@@ -66,10 +66,10 @@
         },
         {
           "name": "https://github.com/ire4ever1190/nort",
-          "str": ">= 0.4.1",
+          "str": ">= 0.7.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.4.1"
+            "ver": "0.7.0"
           }
         }
       ],
@@ -77,6 +77,21 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "2.4.0",
+        "hash": "4a897c1b0b14b450224e376ea4e2ee750eb0b60b",
+        "time": 1798503222
+      },
+      {
+        "tag": "2.3.1",
+        "hash": "f3ad6c927ec6219379d79808a04a85abef4cbeb0",
+        "time": 1798446879
+      },
+      {
+        "tag": "2.3.0",
+        "hash": "323537bd6f182788a9e6e7f6652f49bb2bc98181",
+        "time": 1798439379
+      },
       {
         "tag": "2.2.1",
         "hash": "0a8eb39509b7d3810a09e455a7a152d558df54dc",
@@ -144,8 +159,8 @@
       }
     ],
     "commit": {
-      "hash": "2dcb81a12fb33c0561483a1e320d0070c30999e0",
-      "time": 1798431206
+      "hash": "b8fc6043012f3c3518f2697e1f97b30861951142",
+      "time": 1798517236
     }
   }
 }
