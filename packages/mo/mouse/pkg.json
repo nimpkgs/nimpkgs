@@ -1,10 +1,10 @@
 {
   "name": "mouse",
-  "url": "https://github.com/hiikion/mouse",
+  "url": "https://github.com/Lohorunk/mouse",
   "method": "git",
   "description": "Mouse interactions in nim",
   "license": "MPL-2.0",
-  "web": "https://github.com/hiikion/mouse",
+  "web": "https://github.com/Lohorunk/mouse",
   "tags": [
     "mouse",
     "windows",

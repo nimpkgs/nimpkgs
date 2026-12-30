@@ -1,10 +1,10 @@
 {
   "name": "gnu",
-  "url": "https://github.com/tonogram/gnu",
+  "url": "https://github.com/possdog/gnu",
   "method": "git",
   "description": "Godot-Nim Utility - Godot gamedev with Nim",
   "license": "MIT",
-  "web": "https://github.com/tonogram/gnu",
+  "web": "https://github.com/possdog/gnu",
   "tags": [
     "gamedev",
     "godot",

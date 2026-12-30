@@ -1,10 +1,10 @@
 {
   "name": "ukpolice",
-  "url": "https://github.com/nemuelw/ukpolice",
+  "url": "https://github.com/n3mu3lw/ukpolice",
   "method": "git",
   "description": "Nim wrapper for the UK Police Data API",
   "license": "MIT",
-  "web": "https://github.com/nemuelw/ukpolice",
+  "web": "https://github.com/n3mu3lw/ukpolice",
   "tags": [
     "ukpolice",
     "nim",

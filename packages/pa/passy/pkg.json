@@ -1,10 +1,10 @@
 {
   "name": "passy",
-  "url": "https://github.com/infinitybeond1/passy",
+  "url": "https://github.com/sharflare/passy",
   "method": "git",
   "description": "A fast little password generator",
   "license": "GPL3",
-  "web": "https://github.com/infinitybeond1/passy",
+  "web": "https://github.com/sharflare/passy",
   "tags": [
     "password",
     "generator",

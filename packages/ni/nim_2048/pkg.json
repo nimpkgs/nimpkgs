@@ -1,10 +1,10 @@
 {
   "name": "nim_2048",
-  "url": "https://github.com/enkaito/nim_2048",
+  "url": "https://github.com/enklht/nim_2048",
   "method": "git",
   "description": "2048 game clone runs in your terminal, written in Nim",
   "license": "MIT",
-  "web": "https://github.com/enkaito/nim_2048",
+  "web": "https://github.com/enklht/nim_2048",
   "tags": [
     "game",
     "puzzle",

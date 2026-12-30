@@ -1,10 +1,10 @@
 {
   "name": "anycase",
-  "url": "https://github.com/lamartire/anycase",
+  "url": "https://github.com/epszaw/anycase",
   "method": "git",
   "description": "Convert strings to any case",
   "license": "MIT",
-  "web": "https://github.com/lamartire/anycase",
+  "web": "https://github.com/epszaw/anycase",
   "tags": [
     "camelcase",
     "kebabcase",

@@ -1,6 +1,6 @@
 {
   "name": "geminim",
-  "url": "https://github.com/IDF31/geminim",
+  "url": "https://github.com/ardek66/geminim",
   "method": "git",
   "description": "Simple async Gemini server",
   "license": "BSD-2",

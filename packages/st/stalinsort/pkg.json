@@ -1,10 +1,10 @@
 {
   "name": "stalinsort",
-  "url": "https://github.com/tonogram/stalinsort",
+  "url": "https://github.com/possdog/stalinsort",
   "method": "git",
   "description": "A Nim implementation of the Stalin Sort algorithm.",
   "license": "CC0-1.0",
-  "web": "https://github.com/tonogram/stalinsort",
+  "web": "https://github.com/possdog/stalinsort",
   "tags": [
     "algorithm",
     "sort"

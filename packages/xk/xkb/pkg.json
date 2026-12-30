@@ -1,10 +1,10 @@
 {
   "name": "xkb",
-  "url": "https://github.com/j-james/nim-xkbcommon",
+  "url": "https://github.com/omentic/nim-xkbcommon",
   "method": "git",
   "description": "A light wrapper over xkbcommon",
   "license": "MIT",
-  "web": "https://github.com/j-james/nim-xkbcommon",
+  "web": "https://github.com/omentic/nim-xkbcommon",
   "tags": [
     "xkb",
     "xkbcommon",

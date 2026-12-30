@@ -1,10 +1,10 @@
 {
   "name": "huffman",
-  "url": "https://github.com/xzeshen/huffman",
+  "url": "https://github.com/ringabout/huffman",
   "method": "git",
   "description": "Huffman encode/decode for Nim.",
   "license": "Apache-2.0",
-  "web": "https://github.com/xzeshen/huffman",
+  "web": "https://github.com/ringabout/huffman",
   "tags": [
     "huffman",
     "encode",

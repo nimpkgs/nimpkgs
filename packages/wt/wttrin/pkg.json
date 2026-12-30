@@ -1,10 +1,10 @@
 {
   "name": "wttrin",
-  "url": "https://github.com/Infinitybeond1/wttrin",
+  "url": "https://github.com/sharflare/wttrin",
   "method": "git",
   "description": "A library with functions to fetch weather data from wttr.in",
   "license": "GPL-3.0-or-later",
-  "web": "https://github.com/Infinitybeond1/wttrin",
+  "web": "https://github.com/sharflare/wttrin",
   "tags": [
     "weather",
     "weather-api",

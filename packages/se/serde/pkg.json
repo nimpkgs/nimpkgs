@@ -1,10 +1,10 @@
 {
   "name": "serde",
-  "url": "https://github.com/codex-storage/nim-json",
+  "url": "https://github.com/logos-storage/nim-serde",
   "method": "git",
   "description": "Easy-to-use serialization capabilities (currently json only), with a drop-in replacement for std/json.",
   "license": "MIT",
-  "web": "https://github.com/codex-storage/nim-json",
+  "web": "https://github.com/logos-storage/nim-serde",
   "tags": [
     "library",
     "serialization",

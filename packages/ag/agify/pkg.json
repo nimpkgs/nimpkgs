@@ -1,10 +1,10 @@
 {
   "name": "agify",
-  "url": "https://github.com/nemuelw/nim-agify",
+  "url": "https://github.com/n3mu3lw/nim-agify",
   "method": "git",
   "description": "Nim wrapper for the Agify.io API",
   "license": "GPL-3.0-only",
-  "web": "https://github.com/nemuelw/nim-agify",
+  "web": "https://github.com/n3mu3lw/nim-agify",
   "tags": [
     "agify",
     "agifyio",

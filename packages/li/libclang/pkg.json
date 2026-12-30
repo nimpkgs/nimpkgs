@@ -1,10 +1,10 @@
 {
   "name": "libclang",
-  "url": "https://github.com/cowboy-coders/nim-libclang.git",
+  "url": "https://github.com/jovial/nim-libclang",
   "method": "git",
   "description": "wrapper for libclang (the C-interface of the clang LLVM frontend)",
   "license": "MIT",
-  "web": "https://github.com/cowboy-coders/nim-libclang",
+  "web": "https://github.com/jovial/nim-libclang",
   "tags": [
     "wrapper",
     "bindings",

@@ -1,10 +1,10 @@
 {
   "name": "openssl_evp",
-  "url": "https://github.com/cowboy-coders/nim-openssl-evp",
+  "url": "https://github.com/jovial/nim-openssl-evp",
   "method": "git",
   "description": "Wrapper for OpenSSL's EVP interface",
   "license": "OpenSSL and SSLeay",
-  "web": "https://github.com/cowboy-coders/nim-openssl-evp",
+  "web": "https://github.com/jovial/nim-openssl-evp",
   "tags": [
     "library",
     "crypto",

@@ -1,10 +1,10 @@
 {
   "name": "bcrypt",
-  "url": "https://github.com/ithkuil/bcryptnim/",
+  "url": "https://github.com/runvnc/bcryptnim",
   "method": "git",
   "description": "Wraps the bcrypt (blowfish) library for creating encrypted hashes (useful for passwords)",
   "license": "BSD",
-  "web": "https://www.github.com/ithkuil/bcryptnim/",
+  "web": "https://github.com/runvnc/bcryptnim",
   "tags": [
     "hash",
     "crypto",

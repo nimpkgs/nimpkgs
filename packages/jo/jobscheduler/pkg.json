@@ -10,7 +10,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "1.4.0",
+      "version": "1.4.1",
       "requires": [
         {
           "name": "nim",
@@ -92,8 +92,8 @@
     },
     "hasBin": true,
     "commit": {
-      "hash": "14a82273907f7e17e54f15047c83c3bb5055cd3b",
-      "time": 1795633819
+      "hash": "ff396d11d6e595682ace60b1ceef349593e1ec0f",
+      "time": 1798558027
     }
   }
 }

@@ -1,10 +1,10 @@
 {
   "name": "nimrcon",
-  "url": "https://github.com/mcilya/nimrcon",
+  "url": "https://github.com/ada-af/nimrcon",
   "method": "git",
   "description": "Simple RCON client in Nim lang.",
   "license": "MIT",
-  "web": "https://github.com/mcilya/nimrcon",
+  "web": "https://github.com/ada-af/nimrcon",
   "tags": [
     "rcon",
     "client",

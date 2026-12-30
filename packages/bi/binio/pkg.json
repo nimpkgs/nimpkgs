@@ -1,10 +1,10 @@
 {
   "name": "binio",
-  "url": "https://github.com/Riderfighter/binio",
+  "url": "https://github.com/gabearro/binio",
   "method": "git",
   "description": "Package for packing and unpacking byte data",
   "license": "MIT",
-  "web": "https://github.com/Riderfighter/binio",
+  "web": "https://github.com/gabearro/binio",
   "tags": [
     "structured",
     "byte",

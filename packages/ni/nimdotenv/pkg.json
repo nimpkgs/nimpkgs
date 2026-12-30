@@ -1,10 +1,10 @@
 {
   "name": "nimdotenv",
-  "url": "https://github.com/wioenena-q/nim-dotenv",
+  "url": "https://github.com/wioenena/nim-dotenv",
   "method": "git",
   "description": "Load local environment variables from .env files",
   "license": "MIT",
-  "web": "https://wioenena-q.github.io/nim-dotenv",
+  "web": "https://github.com/wioenena/nim-dotenv",
   "tags": [
     "dotenv"
   ],

@@ -1,10 +1,10 @@
 {
   "name": "nimga",
-  "url": "https://github.com/toshikiohnogi/nimga",
+  "url": "https://github.com/toshikionogi/nimga",
   "method": "git",
   "description": "Genetic Algorithm Library for Nim.",
   "license": "MIT",
-  "web": "https://github.com/toshikiohnogi/nimga",
+  "web": "https://github.com/toshikionogi/nimga",
   "tags": [
     "GeneticAlgorithm",
     "nimga"

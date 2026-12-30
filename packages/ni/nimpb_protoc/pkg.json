@@ -1,10 +1,10 @@
 {
   "name": "nimpb_protoc",
-  "url": "https://github.com/oswjk/nimpb_protoc",
+  "url": "https://github.com/oskaritimperi/nimpb_protoc",
   "method": "git",
   "description": "Protocol Buffers compiler support package for nimpb",
   "license": "MIT",
-  "web": "https://github.com/oswjk/nimpb_protoc",
+  "web": "https://github.com/oskaritimperi/nimpb_protoc",
   "tags": [
     "serialization",
     "protocol-buffers",

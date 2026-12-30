@@ -1,10 +1,10 @@
 {
   "name": "genderize",
-  "url": "https://github.com/nemuelw/genderize",
+  "url": "https://github.com/n3mu3lw/genderize",
   "method": "git",
   "description": "Nim wrapper for the Genderize.io API",
   "license": "GPL-3.0-only",
-  "web": "https://github.com/nemuelw/genderize",
+  "web": "https://github.com/n3mu3lw/genderize",
   "tags": [
     "genderize",
     "genderizeio",

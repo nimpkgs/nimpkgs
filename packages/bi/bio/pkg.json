@@ -1,10 +1,10 @@
 {
   "name": "bio",
-  "url": "https://github.com/xzeshen/bio",
+  "url": "https://github.com/ringabout/bio",
   "method": "git",
   "description": "Bytes utils for Nim.",
   "license": "Apache-2.0",
-  "web": "https://github.com/xzeshen/bio",
+  "web": "https://github.com/ringabout/bio",
   "tags": [
     "streams",
     "endians"

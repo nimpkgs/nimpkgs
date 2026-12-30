@@ -1,10 +1,10 @@
 {
   "name": "geocoding",
-  "url": "https://github.com/saratchandra92/nim-geocoding",
+  "url": "https://github.com/iamd3vil/nim-geocoding",
   "method": "git",
   "description": "A simple library for Google Maps Geocoding API",
   "license": "MIT",
-  "web": "https://github.com/saratchandra92/nim-geocoding",
+  "web": "https://github.com/iamd3vil/nim-geocoding",
   "tags": [
     "library",
     "geocoding",

@@ -1,10 +1,10 @@
 {
   "name": "nmiline",
-  "url": "https://github.com/mzteruru52/NmiLine",
+  "url": "https://github.com/Lintfy/NmiLine",
   "method": "git",
   "description": "Plotting tool using NiGui",
   "license": "MIT",
-  "web": "https://github.com/mzteruru52/NmiLine",
+  "web": "https://github.com/Lintfy/NmiLine",
   "tags": [
     "graph"
   ],

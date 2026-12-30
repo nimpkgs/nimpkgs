@@ -1,10 +1,10 @@
 {
   "name": "meta",
-  "url": "https://github.com/RainbowAsteroids/meta",
+  "url": "https://github.com/micycle8778/meta",
   "method": "git",
   "description": "View and set the metadata for audio files",
   "license": "GPL-3.0-or-later",
-  "web": "https://github.com/RainbowAsteroids/meta",
+  "web": "https://github.com/micycle8778/meta",
   "tags": [
     "metadata",
     "music",

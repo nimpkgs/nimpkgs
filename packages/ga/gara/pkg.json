@@ -1,10 +1,10 @@
 {
   "name": "gara",
-  "url": "https://github.com/alehander42/gara",
+  "url": "https://github.com/alehander92/gara",
   "method": "git",
   "description": "A pattern matching library",
   "license": "MIT",
-  "web": "https://github.com/alehander42/gara",
+  "web": "https://github.com/alehander92/gara",
   "tags": [
     "nim",
     "pattern"

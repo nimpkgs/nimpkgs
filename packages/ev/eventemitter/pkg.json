@@ -1,10 +1,10 @@
 {
   "name": "eventemitter",
-  "url": "https://github.com/al-bimani/eventemitter",
+  "url": "https://github.com/0cube1/eventemitter",
   "method": "git",
   "description": "event emitter for nim",
   "license": "MIT",
-  "web": "https://github.com/al-bimani/eventemitter",
+  "web": "https://github.com/0cube1/eventemitter",
   "tags": [
     "eventemitter",
     "events",

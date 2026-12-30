@@ -1,11 +1,11 @@
 {
   "name": "nimchromepath",
-  "url": "https://github.com/felipetesc/NimChromePath",
+  "url": "https://github.com/ftoraur/NimChromePath",
   "method": "git",
   "description": "Thin lib to find if chrome exists on Windows, Mac, or Linux.",
   "license": "MIT",
-  "web": "https://github.com/felipetesc/NimChromePath",
-  "doc": "https://github.com/felipetesc/NimChromePath",
+  "web": "https://github.com/ftoraur/NimChromePath",
+  "doc": "https://github.com/ftoraur/NimChromePath",
   "tags": [
     "chrome",
     "path",

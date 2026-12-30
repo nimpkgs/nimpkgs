@@ -1,10 +1,10 @@
 {
   "name": "nerve",
-  "url": "https://github.com/nepeckman/nerve-rpc",
+  "url": "https://github.com/vepeckman/nerve-rpc",
   "method": "git",
   "description": "A RPC framework for building web APIs",
   "license": "MIT",
-  "web": "https://github.com/nepeckman/nerve-rpc",
+  "web": "https://github.com/vepeckman/nerve-rpc",
   "tags": [
     "rpc",
     "framework",

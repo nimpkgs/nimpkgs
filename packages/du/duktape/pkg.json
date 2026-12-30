@@ -1,10 +1,10 @@
 {
   "name": "duktape",
-  "url": "https://github.com/manguluka/duktape-nim",
+  "url": "https://github.com/bingX4devX/duktape-nim",
   "method": "git",
   "description": "wrapper for the Duktape embeddable Javascript engine",
   "license": "MIT",
-  "web": "https://github.com/manguluka/duktape-nim",
+  "web": "https://github.com/bingX4devX/duktape-nim",
   "tags": [
     "js",
     "javascript",

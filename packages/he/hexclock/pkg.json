@@ -1,10 +1,10 @@
 {
   "name": "hexclock",
-  "url": "https://github.com/RainbowAsteroids/hexclock",
+  "url": "https://github.com/micycle8778/hexclock",
   "method": "git",
   "description": "Hex clock made in SDL and Nim",
   "license": "GPL-3.0-only",
-  "web": "https://github.com/RainbowAsteroids/hexclock",
+  "web": "https://github.com/micycle8778/hexclock",
   "tags": [
     "sdl",
     "gui",

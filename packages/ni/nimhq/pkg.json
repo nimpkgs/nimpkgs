@@ -1,10 +1,10 @@
 {
   "name": "nimhq",
-  "url": "https://github.com/sillibird/nimhq",
+  "url": "https://github.com/bird/nimhq",
   "method": "git",
   "description": "HQ Trivia API wrapper for Nim",
   "license": "MIT",
-  "web": "https://github.com/sillibird/nimhq",
+  "web": "https://github.com/bird/nimhq",
   "tags": [
     "library",
     "api",

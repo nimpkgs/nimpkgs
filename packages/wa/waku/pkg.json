@@ -1,10 +1,10 @@
 {
   "name": "waku",
-  "url": "https://github.com/waku-org/nwaku",
+  "url": "https://github.com/logos-messaging/logos-delivery",
   "method": "git",
   "description": "Implementation of the Waku protocol",
   "license": "Apache License 2.0",
-  "web": "https://github.com/waku-org/nwaku",
+  "web": "https://github.com/logos-messaging/logos-delivery",
   "tags": [
     "peet-to-peer",
     "communication",
@@ -750,8 +750,8 @@
       }
     ],
     "commit": {
-      "hash": "46f1c20d1122fcc23d2abc30504b76df62f5f938",
-      "time": 1798477978
+      "hash": "757817d254190409bb6a29c3680048c8de46851c",
+      "time": 1798604696
     }
   }
 }

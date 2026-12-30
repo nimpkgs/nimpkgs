@@ -1,10 +1,10 @@
 {
   "name": "clapfn",
-  "url": "https://github.com/oliversandli/clapfn",
+  "url": "https://github.com/oliverdelancey/clapfn",
   "method": "git",
   "description": "A fast and simple command line argument parser inspired by Python's argparse.",
   "license": "MIT",
-  "web": "https://github.com/oliversandli/clapfn",
+  "web": "https://github.com/oliverdelancey/clapfn",
   "tags": [
     "cli",
     "library",

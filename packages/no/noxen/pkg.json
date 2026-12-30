@@ -1,10 +1,10 @@
 {
   "name": "noxen",
-  "url": "https://github.com/ptVoid/noxen",
+  "url": "https://github.com/safiworks/noxen",
   "method": "git",
   "description": "highly customizable terminal boxes for nim!",
   "license": "MIT",
-  "web": "https://github.com/ptVoid/noxen",
+  "web": "https://github.com/safiworks/noxen",
   "tags": [
     "libary",
     "terminal",

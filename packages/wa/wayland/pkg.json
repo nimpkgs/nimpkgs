@@ -1,10 +1,10 @@
 {
   "name": "wayland",
-  "url": "https://github.com/j-james/nim-wayland",
+  "url": "https://github.com/omentic/nim-wayland",
   "method": "git",
   "description": "Nim bindings for Wayland",
   "license": "MIT",
-  "web": "https://github.com/j-james/nim-wayland",
+  "web": "https://github.com/omentic/nim-wayland",
   "tags": [
     "wayland",
     "wrapper",

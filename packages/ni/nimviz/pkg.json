@@ -1,10 +1,10 @@
 {
   "name": "nimviz",
-  "url": "https://github.com/Rekihyt/nimviz",
+  "url": "https://github.com/hugh-fox/nimviz",
   "method": "git",
   "description": "A wrapper for the graphviz c api.",
   "license": "MIT",
-  "web": "https://github.com/Rekihyt/nimviz",
+  "web": "https://github.com/hugh-fox/nimviz",
   "tags": [
     "graphviz",
     "library",

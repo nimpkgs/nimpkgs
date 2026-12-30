@@ -1,10 +1,10 @@
 {
   "name": "tweens",
-  "url": "https://github.com/RainbowAsteroids/tweens",
+  "url": "https://github.com/micycle8778/tweens",
   "method": "git",
   "description": "Basic tweening library for Nim",
   "license": "MIT",
-  "web": "https://github.com/RainbowAsteroids/tweens",
+  "web": "https://github.com/micycle8778/tweens",
   "tags": [
     "tween",
     "math",

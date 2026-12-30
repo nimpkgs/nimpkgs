@@ -1,10 +1,10 @@
 {
   "name": "colorizeEcho",
-  "url": "https://github.com/s3pt3mb3r/colorizeEcho",
+  "url": "https://github.com/vxcall/colorizeEcho",
   "method": "git",
   "description": "colorizeEcho is a package which colorize echo message on Windows command prompt.",
   "license": "MIT",
-  "web": "https://github.com/s3pt3mb3r/colorizeEcho",
+  "web": "https://github.com/vxcall/colorizeEcho",
   "tags": [
     "windows",
     "commandprompt",

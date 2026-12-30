@@ -1,10 +1,10 @@
 {
   "name": "Remotery",
-  "url": "https://github.com/Halsys/Nim-Remotery",
+  "url": "https://github.com/auRose94/Nim-Remotery",
   "method": "git",
   "description": "Nim wrapper for (and with) Celtoys's Remotery",
   "license": "Apache License 2.0",
-  "web": "https://github.com/Halsys/Nim-Remotery",
+  "web": "https://github.com/auRose94/Nim-Remotery",
   "tags": [
     "wrapper",
     "opengl",

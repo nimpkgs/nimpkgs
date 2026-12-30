@@ -1,10 +1,10 @@
 {
   "name": "nimpretty_t",
-  "url": "https://github.com/tobealive/nimpretty_t",
+  "url": "https://github.com/ttytm/nimpretty_t",
   "method": "git",
   "description": "Use nimpretty with tab indentation.",
   "license": "MIT",
-  "web": "https://github.com/tobealive/nimpretty_t",
+  "web": "https://github.com/ttytm/nimpretty_t",
   "tags": [
     "nimpretty",
     "code",

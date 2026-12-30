@@ -1,10 +1,10 @@
 {
   "name": "redissessions",
-  "url": "https://github.com/ithkuil/redissessions/",
+  "url": "https://github.com/runvnc/redissessions",
   "method": "git",
   "description": "Redis-backed sessions for jester",
   "license": "MIT",
-  "web": "https://github.com/ithkuil/redissessions/",
+  "web": "https://github.com/runvnc/redissessions",
   "tags": [
     "jester",
     "sessions",

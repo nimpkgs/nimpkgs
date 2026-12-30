@@ -1,10 +1,10 @@
 {
   "name": "interface_implements",
-  "url": "https://github.com/itsumura-h/nim-interface-implements",
+  "url": "https://github.com/dumblepy/nim-interface-implements",
   "method": "git",
   "description": "implements macro creates toInterface proc.",
   "license": "MIT",
-  "web": "https://github.com/itsumura-h/nim-interface-implements",
+  "web": "https://github.com/dumblepy/nim-interface-implements",
   "tags": [
     "interface"
   ],

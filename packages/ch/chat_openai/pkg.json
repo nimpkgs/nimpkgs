@@ -1,10 +1,10 @@
 {
   "name": "chat_openai",
-  "url": "https://github.com/joshuajohncohen/chat_openai-nim",
+  "url": "https://github.com/jcEntity/chat_openai-nim",
   "method": "git",
   "description": "A CLI for the Chat series of models provided by OpenAI",
   "license": "MIT",
-  "web": "https://github.com/joshuajohncohen/chat_openai-nim",
+  "web": "https://github.com/jcEntity/chat_openai-nim",
   "tags": [
     "openai",
     "chatgpt",

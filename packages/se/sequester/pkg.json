@@ -1,10 +1,10 @@
 {
   "name": "sequester",
-  "url": "https://github.com/fallingduck/sequester",
+  "url": "https://github.com/jackvandrunen/sequester",
   "method": "git",
   "description": "Library for converting sequences to strings. Also has PHP-inspired explode and implode procs.",
   "license": "ISC",
-  "web": "https://github.com/fallingduck/sequester",
+  "web": "https://github.com/jackvandrunen/sequester",
   "tags": [
     "library",
     "seq",

@@ -1,10 +1,10 @@
 {
   "name": "trayx",
-  "url": "https://github.com/teob97/T-RayX",
+  "url": "https://github.com/matteobaratto/T-RayX",
   "method": "git",
   "description": "Ray tracing",
   "license": "GPL3",
-  "web": "https://github.com/teob97/T-RayX",
+  "web": "https://github.com/matteobaratto/T-RayX",
   "tags": [
     "raytracing",
     "package"

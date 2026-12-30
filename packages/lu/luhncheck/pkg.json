@@ -1,10 +1,10 @@
 {
   "name": "luhncheck",
-  "url": "https://github.com/sillibird/luhncheck",
+  "url": "https://github.com/bird/luhncheck",
   "method": "git",
   "description": "Implementation of Luhn algorithm in nim.",
   "license": "MIT",
-  "web": "https://github.com/sillibird/luhncheck",
+  "web": "https://github.com/bird/luhncheck",
   "tags": [
     "library",
     "algorithm"

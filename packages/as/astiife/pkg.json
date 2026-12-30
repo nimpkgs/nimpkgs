@@ -1,10 +1,10 @@
 {
   "name": "astiife",
-  "url": "https://github.com/xjzh123/astiife",
+  "url": "https://github.com/therebe4/astiife",
   "method": "git",
   "description": "AST IIFE for nim. Generate code with AST.",
   "license": "MIT",
-  "web": "https://github.com/xjzh123/astiife",
+  "web": "https://github.com/therebe4/astiife",
   "tags": [
     "macros"
   ],

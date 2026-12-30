@@ -1,10 +1,10 @@
 {
   "name": "euwren",
-  "url": "https://github.com/liquid600pgm/euwren",
+  "url": "https://github.com/liquidev/euwren",
   "method": "git",
   "description": "High-level Wren wrapper",
   "license": "MIT",
-  "web": "https://github.com/liquid600pgm/euwren",
+  "web": "https://github.com/liquidev/euwren",
   "tags": [
     "wren",
     "embedded",

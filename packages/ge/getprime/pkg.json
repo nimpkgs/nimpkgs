@@ -1,10 +1,10 @@
 {
   "name": "getprime",
-  "url": "https://github.com/xjzh123/getprime",
+  "url": "https://github.com/therebe4/getprime",
   "method": "git",
   "description": "Generate random prime numbers, and do prime number tests. Note: don't support prime numbers larger than approximately 3037000499 (sqrt(int.high)).",
   "license": "MIT",
-  "web": "https://github.com/xjzh123/getprime",
+  "web": "https://github.com/therebe4/getprime",
   "tags": [
     "math",
     "prime numbers",

@@ -1,10 +1,10 @@
 {
   "name": "nimhuml",
-  "url": "https://github.com/w3Abhishek/nimhuml",
+  "url": "https://github.com/vaultdmn/nimhuml",
   "method": "git",
   "description": "A Nim implementation of HUML (Human-Oriented Markup Language) parser and serializer",
   "license": "MIT",
-  "web": "https://github.com/w3Abhishek/nimhuml",
+  "web": "https://github.com/vaultdmn/nimhuml",
   "tags": [
     "huml",
     "parser",

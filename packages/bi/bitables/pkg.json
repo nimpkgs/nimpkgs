@@ -1,10 +1,10 @@
 {
   "name": "bitables",
-  "url": "https://github.com/Retkid/bitables",
+  "url": "https://github.com/albassort/bitables",
   "method": "git",
   "description": "bidirectional {maps, tables, dictionaries} in nim",
   "license": "MIT",
-  "web": "https://github.com/Retkid/bitables",
+  "web": "https://github.com/albassort/bitables",
   "tags": [
     "tables",
     "maps"

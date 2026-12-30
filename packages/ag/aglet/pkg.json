@@ -1,10 +1,10 @@
 {
   "name": "aglet",
-  "url": "https://github.com/liquid600pgm/aglet",
+  "url": "https://github.com/liquidev/aglet",
   "method": "git",
   "description": "A safe, high-level, optimized OpenGL wrapper",
   "license": "MIT",
-  "web": "https://github.com/liquid600pgm/aglet",
+  "web": "https://github.com/liquidev/aglet",
   "tags": [
     "graphics",
     "opengl",

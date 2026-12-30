@@ -1,10 +1,10 @@
 {
   "name": "libp2pdht",
-  "url": "https://github.com/codex-storage/nim-codex-dht",
+  "url": "https://github.com/logos-storage/logos-storage-nim-dht",
   "method": "git",
   "description": "DHT based on the libp2p Kademlia spec",
   "license": "Apache License 2.0",
-  "web": "https://github.com/codex-storage/nim-codex-dht",
+  "web": "https://github.com/logos-storage/logos-storage-nim-dht",
   "tags": [
     "library",
     "networking",

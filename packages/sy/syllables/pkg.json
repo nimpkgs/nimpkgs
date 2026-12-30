@@ -1,10 +1,10 @@
 {
   "name": "syllables",
-  "url": "https://github.com/tonogram/nim-syllables",
+  "url": "https://github.com/possdog/nim-syllables",
   "method": "git",
   "description": "Syllable estimation for Nim.",
   "license": "MIT",
-  "web": "https://github.com/tonogram/nim-syllables",
+  "web": "https://github.com/possdog/nim-syllables",
   "tags": [
     "library",
     "language",

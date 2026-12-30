@@ -1,10 +1,10 @@
 {
   "name": "nationalize",
-  "url": "https://github.com/nemuelw/nationalize",
+  "url": "https://github.com/n3mu3lw/nationalize",
   "method": "git",
   "description": "Nim wrapper for the Nationalize.io API",
   "license": "GPL-3.0-only",
-  "web": "https://github.com/nemuelw/nationalize",
+  "web": "https://github.com/n3mu3lw/nationalize",
   "tags": [
     "nationalize",
     "nationalizeio",

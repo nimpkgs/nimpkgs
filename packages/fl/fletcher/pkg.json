@@ -1,10 +1,10 @@
 {
   "name": "fletcher",
-  "url": "https://github.com/Akito13/nim-fletcher",
+  "url": "https://github.com/theAkito/nim-fletcher",
   "method": "git",
   "description": "Implementation of the Fletcher checksum algorithm.",
   "license": "GPLv3+",
-  "web": "https://github.com/Akito13/nim-fletcher",
+  "web": "https://github.com/theAkito/nim-fletcher",
   "tags": [
     "algorithm",
     "checksum",

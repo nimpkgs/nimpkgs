@@ -1,10 +1,10 @@
 {
   "name": "replim",
-  "url": "https://github.com/gmshiba/replim",
+  "url": "https://github.com/mtshiba/replim",
   "method": "git",
   "description": "most quick REPL of nim",
   "license": "MIT",
-  "web": "https://github.com/gmshiba/replim",
+  "web": "https://github.com/mtshiba/replim",
   "tags": [
     "repl",
     "binary",

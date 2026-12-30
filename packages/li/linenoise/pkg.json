@@ -1,10 +1,10 @@
 {
   "name": "linenoise",
-  "url": "https://github.com/fallingduck/linenoise-nim",
+  "url": "https://github.com/jackvandrunen/linenoise-nim",
   "method": "git",
   "description": "Wrapper for linenoise, a free, self-contained alternative to GNU readline.",
   "license": "BSD",
-  "web": "https://github.com/fallingduck/linenoise-nim",
+  "web": "https://github.com/jackvandrunen/linenoise-nim",
   "tags": [
     "linenoise",
     "readline",

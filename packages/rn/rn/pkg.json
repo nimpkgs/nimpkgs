@@ -1,10 +1,10 @@
 {
   "name": "rn",
-  "url": "https://github.com/xioren/rn",
+  "url": "https://github.com/vercingetorx/rn",
   "method": "git",
   "description": "minimal, performant mass file renamer",
   "license": "MIT",
-  "web": "https://github.com/xioren/rn",
+  "web": "https://github.com/vercingetorx/rn",
   "tags": [
     "rename",
     "mass",

@@ -1,10 +1,10 @@
 {
   "name": "ArrayFireNim",
-  "url": "https://github.com/bitstormGER/ArrayFire-Nim",
+  "url": "https://github.com/bitstormFA/ArrayFire-Nim",
   "method": "git",
   "description": "A nim wrapper for ArrayFire",
   "license": "BSD",
-  "web": "https://github.com/bitstormGER/ArrayFire-Nim",
+  "web": "https://github.com/bitstormFA/ArrayFire-Nim",
   "tags": [
     "array",
     "linear",

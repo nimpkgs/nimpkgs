@@ -1,10 +1,10 @@
 {
   "name": "myip",
-  "url": "https://github.com/nemuelw/myip",
+  "url": "https://github.com/n3mu3lw/myip",
   "method": "git",
   "description": "Nim client for the MyIP (https://my-ip.io) API",
   "license": "GPL-3.0-only",
-  "web": "https://github.com/nemuelw/myip",
+  "web": "https://github.com/n3mu3lw/myip",
   "tags": [
     "myip",
     "my-ip",

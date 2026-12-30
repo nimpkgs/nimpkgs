@@ -1,10 +1,10 @@
 {
   "name": "delight",
-  "url": "https://github.com/liquid600pgm/delight",
+  "url": "https://github.com/liquidev/delight",
   "method": "git",
   "description": "Engine-agnostic library for computing 2D raycasted lights",
   "license": "MIT",
-  "web": "https://github.com/liquid600pgm/delight",
+  "web": "https://github.com/liquidev/delight",
   "tags": [
     "raycasting",
     "math",

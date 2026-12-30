@@ -1,10 +1,10 @@
 {
   "name": "nclap",
-  "url": "https://github.com/AinTEAsports/nclap",
+  "url": "https://github.com/aintea4/nclap",
   "method": "git",
   "description": "A simple clap-like command line argument parser written in Nim",
   "license": "MIT",
-  "web": "https://github.com/AinTEAsports/nclap",
+  "web": "https://github.com/aintea4/nclap",
   "tags": [
     "cli",
     "argument",

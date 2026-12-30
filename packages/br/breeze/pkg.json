@@ -1,10 +1,10 @@
 {
   "name": "breeze",
-  "url": "https://github.com/alehander42/breeze",
+  "url": "https://github.com/alehander92/breeze",
   "method": "git",
   "description": "A dsl for writing macros in Nim",
   "license": "MIT",
-  "web": "https://github.com/alehander42/breeze",
+  "web": "https://github.com/alehander92/breeze",
   "tags": [
     "dsl",
     "macro",

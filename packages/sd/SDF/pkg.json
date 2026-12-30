@@ -1,10 +1,10 @@
 {
   "name": "SDF",
-  "url": "https://github.com/Halsys/SDF.nim",
+  "url": "https://github.com/auRose94/SDF.nim",
   "method": "git",
   "description": "Signed Distance Field builder for contour texturing in Nim",
   "license": "MIT",
-  "web": "https://github.com/Halsys/SDF.nim",
+  "web": "https://github.com/auRose94/SDF.nim",
   "tags": [
     "sdf",
     "text",

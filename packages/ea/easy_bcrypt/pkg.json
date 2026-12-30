@@ -1,6 +1,6 @@
 {
   "name": "easy_bcrypt",
-  "url": "https://github.com/Akito13/easy-bcrypt.git",
+  "url": "https://github.com/theAkito/easy-bcrypt",
   "method": "git",
   "description": "A simple wrapper providing a convenient reentrant interface for the bcrypt password hashing algorithm.",
   "license": "CC0",

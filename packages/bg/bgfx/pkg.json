@@ -1,10 +1,10 @@
 {
   "name": "bgfx",
-  "url": "https://github.com/Halsys/nim-bgfx",
+  "url": "https://github.com/auRose94/nim-bgfx",
   "method": "git",
   "description": "BGFX wrapper for the nim programming language.",
   "license": "BSD2",
-  "web": "https://github.com/Halsys/nim-bgfx",
+  "web": "https://github.com/auRose94/nim-bgfx",
   "tags": [
     "wrapper",
     "media",

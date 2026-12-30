@@ -1,10 +1,10 @@
 {
   "name": "nsh",
-  "url": "https://github.com/gmshiba/nish",
+  "url": "https://github.com/mtshiba/nsh",
   "method": "git",
   "description": "nsh: Nim SHell(cross platform)",
   "license": "MIT",
-  "web": "https://github.com/gmshiba/nish",
+  "web": "https://github.com/mtshiba/nsh",
   "tags": [
     "shell",
     "repl"

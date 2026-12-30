@@ -1,10 +1,10 @@
 {
   "name": "crowncalc",
-  "url": "https://github.com/RainbowAsteroids/crowncalc",
+  "url": "https://github.com/micycle8778/crowncalc",
   "method": "git",
   "description": "Basic calculator in Nim",
   "license": "MIT",
-  "web": "https://github.com/RainbowAsteroids/crowncalc",
+  "web": "https://github.com/micycle8778/crowncalc",
   "tags": [
     "calculator",
     "sdl",

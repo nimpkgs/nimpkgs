@@ -1,10 +1,10 @@
 {
   "name": "spinner",
-  "url": "https://github.com/tonogram/spinner",
+  "url": "https://github.com/possdog/spinner",
   "method": "git",
   "description": "Prebuilt components for the Fidget GUI library.",
   "license": "MIT",
-  "web": "https://github.com/tonogram/spinner",
+  "web": "https://github.com/possdog/spinner",
   "tags": [
     "ui",
     "gui",

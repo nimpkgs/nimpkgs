@@ -1,10 +1,10 @@
 {
   "name": "morsecode",
-  "url": "https://github.com/nemuelw/morsecode",
+  "url": "https://github.com/n3mu3lw/morsecode",
   "method": "git",
   "description": "Encode and decode text using standard international Morse code",
   "license": "GPL-3.0-or-later",
-  "web": "https://github.com/nemuelw/morsecode",
+  "web": "https://github.com/n3mu3lw/morsecode",
   "tags": [
     "morse",
     "morsecode",

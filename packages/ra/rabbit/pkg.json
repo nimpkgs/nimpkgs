@@ -1,10 +1,10 @@
 {
   "name": "rabbit",
-  "url": "https://github.com/tonogram/rabbit",
+  "url": "https://github.com/possdog/rabbit",
   "method": "git",
   "description": "The Hundred Rabbits theme ecosystem brought to Nim.",
   "license": "MIT",
-  "web": "https://github.com/tonogram/rabbit",
+  "web": "https://github.com/possdog/rabbit",
   "tags": [
     "library",
     "chroma",

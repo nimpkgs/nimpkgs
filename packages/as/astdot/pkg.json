@@ -1,10 +1,10 @@
 {
   "name": "astdot",
-  "url": "https://github.com/Rekihyt/astdot",
+  "url": "https://github.com/hugh-fox/astdot",
   "method": "git",
   "description": "Prints a dot graph of a nim ast dumped using the `dumpTree` macro.",
   "license": "MIT",
-  "web": "https://github.com/Rekihyt/astdot",
+  "web": "https://github.com/hugh-fox/astdot",
   "tags": [
     "ast",
     "dot",

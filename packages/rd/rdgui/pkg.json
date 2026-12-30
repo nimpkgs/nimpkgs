@@ -1,10 +1,10 @@
 {
   "name": "rdgui",
-  "url": "https://github.com/liquid600pgm/rdgui",
+  "url": "https://github.com/liquidev/rdgui",
   "method": "git",
   "description": "A modular GUI toolkit for rapid",
   "license": "MIT",
-  "web": "https://github.com/liquid600pgm/rdgui",
+  "web": "https://github.com/liquidev/rdgui",
   "tags": [
     "modular",
     "retained",

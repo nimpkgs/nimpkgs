@@ -1,10 +1,10 @@
 {
   "name": "nimpass",
-  "url": "https://github.com/xioren/NimPass",
+  "url": "https://github.com/vercingetorx/NimPass",
   "method": "git",
   "description": "quickly generate cryptographically secure passwords and phrases",
   "license": "MIT",
-  "web": "https://github.com/xioren/NimPass",
+  "web": "https://github.com/vercingetorx/NimPass",
   "tags": [
     "password",
     "passphrase",

@@ -1,10 +1,10 @@
 {
   "name": "hangover",
-  "url": "https://github.com/bob16795/hangover",
+  "url": "https://github.com/prestosilver/Hangover",
   "method": "git",
   "description": "A game engine in Nim with an opengl backend",
   "license": "MIT",
-  "web": "https://github.com/bob16795/hangover",
+  "web": "https://github.com/prestosilver/Hangover",
   "tags": [
     "game",
     "engine",

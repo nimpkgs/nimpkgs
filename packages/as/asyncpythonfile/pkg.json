@@ -1,10 +1,10 @@
 {
   "name": "asyncpythonfile",
-  "url": "https://github.com/fallingduck/asyncpythonfile-nim",
+  "url": "https://github.com/jackvandrunen/asyncpythonfile-nim",
   "method": "git",
   "description": "High level, asynchronous file API mimicking Python's file interface.",
   "license": "ISC",
-  "web": "https://github.com/fallingduck/asyncpythonfile-nim",
+  "web": "https://github.com/jackvandrunen/asyncpythonfile-nim",
   "tags": [
     "async",
     "asynchronous",

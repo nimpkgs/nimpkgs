@@ -1,10 +1,10 @@
 {
   "name": "clim",
-  "url": "https://github.com/xjzh123/clim",
+  "url": "https://github.com/therebe4/clim",
   "method": "git",
   "description": "Yet another CLI option parser generator for Nim.",
   "license": "MIT",
-  "web": "https://github.com/xjzh123/clim",
+  "web": "https://github.com/therebe4/clim",
   "tags": [
     "cli",
     "macros"

@@ -1,10 +1,10 @@
 {
   "name": "leveldbstatic",
-  "url": "https://github.com/codex-storage/nim-leveldb",
+  "url": "https://github.com/logos-storage/nim-leveldb",
   "method": "git",
   "description": "Statically linked LevelDB wrapper for Nim",
   "license": "MIT",
-  "web": "https://github.com/codex-storage/nim-leveldb",
+  "web": "https://github.com/logos-storage/nim-leveldb",
   "tags": [
     "leveldb",
     "library",

@@ -1,10 +1,10 @@
 {
   "name": "tpdne",
-  "url": "https://github.com/nemuelw/tpdne",
+  "url": "https://github.com/n3mu3lw/tpdne",
   "method": "git",
   "description": "Fetch and optionally save AI-generated faces from thispersondoesnotexist.com",
   "license": "MIT",
-  "web": "https://github.com/nemuelw/tpdne",
+  "web": "https://github.com/n3mu3lw/tpdne",
   "tags": [
     "thispersondoesnotexist",
     "thispersondoesnotexist.com",

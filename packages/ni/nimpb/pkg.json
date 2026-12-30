@@ -1,10 +1,10 @@
 {
   "name": "nimpb",
-  "url": "https://github.com/oswjk/nimpb",
+  "url": "https://github.com/oskaritimperi/nimpb",
   "method": "git",
   "description": "A Protocol Buffers library for Nim",
   "license": "MIT",
-  "web": "https://github.com/oswjk/nimpb",
+  "web": "https://github.com/oskaritimperi/nimpb",
   "tags": [
     "serialization",
     "protocol-buffers",

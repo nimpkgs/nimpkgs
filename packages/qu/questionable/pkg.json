@@ -1,10 +1,10 @@
 {
   "name": "questionable",
-  "url": "https://github.com/codex-storage/questionable",
+  "url": "https://github.com/logos-storage/questionable",
   "method": "git",
   "description": "Elegant optional types",
   "license": "MIT",
-  "web": "https://github.com/markspanbroek/questionable",
+  "web": "https://github.com/logos-storage/questionable",
   "tags": [
     "option",
     "result",

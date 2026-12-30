@@ -1,10 +1,10 @@
 {
   "name": "palladian",
-  "url": "https://github.com/itsumura-h/nim-palladian",
+  "url": "https://github.com/dumblepy/nim-palladian",
   "method": "git",
   "description": "A Frontend Web Framework for Nim based on Preact",
   "license": "MIT",
-  "web": "https://github.com/itsumura-h/nim-palladian",
+  "web": "https://github.com/dumblepy/nim-palladian",
   "tags": [
     "web",
     "frontend"

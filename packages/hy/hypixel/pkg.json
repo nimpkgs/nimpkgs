@@ -1,10 +1,10 @@
 {
   "name": "hypixel",
-  "url": "https://github.com/tonogram/hypixel-nim",
+  "url": "https://github.com/possdog/hypixel-nim",
   "method": "git",
   "description": "The Hypixel API, in Nim.",
   "license": "MIT",
-  "web": "https://github.com/tonogram/hypixel-nim",
+  "web": "https://github.com/possdog/hypixel-nim",
   "tags": [
     "api",
     "minecraft",
