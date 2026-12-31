@@ -11,7 +11,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.12.4",
+      "version": "0.12.5",
       "requires": [
         {
           "name": "nim",
@@ -38,6 +38,14 @@
           }
         },
         {
+          "name": "stew",
+          "str": ">= 0.6.4",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.6.4"
+          }
+        },
+        {
           "name": "json_serialization",
           "str": ">= 0.4.0",
           "ver": {
@@ -47,10 +55,10 @@
         },
         {
           "name": "testutils",
-          "str": ">= 0.8.0",
+          "str": ">= 0.8.4",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.8.0"
+            "ver": "0.8.4"
           }
         }
       ],
@@ -58,6 +66,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v0.12.5",
+        "hash": "1e09efbe78b5f98104277a69d64e03bf58b32b60",
+        "time": 1798649823
+      },
       {
         "tag": "v0.12.4",
         "hash": "45c823b8af409f82fa35fd5e1f6a7c9a06fe3137",
@@ -205,8 +218,8 @@
       }
     ],
     "commit": {
-      "hash": "3ac91883967ce5912652d2c4eb5c7fc5367eda4c",
-      "time": 1792406097
+      "hash": "1e09efbe78b5f98104277a69d64e03bf58b32b60",
+      "time": 1798649823
     }
   }
 }

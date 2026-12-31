@@ -1,0 +1,36 @@
+{
+  "name": "intflags",
+  "url": "https://github.com/nim-meta/intflags",
+  "method": "git",
+  "description": "sugar to generate intflag enum as well as operations",
+  "license": "MIT",
+  "doc": "https://nim-meta.github.io/intflags",
+  "tags": [
+    "enum",
+    "library",
+    "pure",
+    "macros",
+    "metaprogramming"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": "> 2.0.8",
+          "ver": {
+            "kind": "verLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "0f92ee2119267c015e7eb01ceacc17d89071a7cb",
+      "time": 1796991902
+    }
+  }
+}

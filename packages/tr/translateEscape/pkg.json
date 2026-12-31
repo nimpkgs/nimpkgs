@@ -1,0 +1,36 @@
+{
+  "name": "translateEscape",
+  "url": "https://github.com/nimpylib/translateEscape",
+  "method": "git",
+  "description": "A escape-character translator for string literals, in Python format",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/translateEscape",
+  "doc": "https://translateEscape.nimpylib.org",
+  "tags": [
+    "string",
+    "escape-sequences",
+    "unicode",
+    "parsing"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": "> 2.0.8",
+          "ver": {
+            "kind": "verLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "fc14ca30cf4f736ddc7c5faee2d594ca0c592d87",
+      "time": 1771658929
+    }
+  }
+}

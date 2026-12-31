@@ -1,0 +1,35 @@
+{
+  "name": "unicode_space_decimal",
+  "url": "https://github.com/nimpylib/unicode_space_decimal",
+  "method": "git",
+  "description": "part of unicodedata, for spaces and decimals",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/unicode_space_decimal",
+  "doc": "https://unicode-space-decimal.nimpylib.org",
+  "tags": [
+    "unicode",
+    "unicodedata",
+    "text"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "b4440a1e6185bd7629762846ce774aca67e7dfb1",
+      "time": 1773478268
+    }
+  }
+}

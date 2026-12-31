@@ -15,14 +15,14 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.1.13",
+      "version": "0.1.15",
       "requires": [
         {
           "name": "nim",
-          "str": ">= 2.2.10",
+          "str": ">= 2.2.12",
           "ver": {
             "kind": "verEqLater",
-            "ver": "2.2.10"
+            "ver": "2.2.12"
           }
         },
         {
@@ -43,26 +43,26 @@
         },
         {
           "name": "openparser",
-          "str": ">= 0.3.4",
+          "str": ">= 0.4.8",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.3.4"
+            "ver": "0.4.8"
           }
         },
         {
           "name": "threading",
-          "str": ">= 0.2.0",
+          "str": ">= 0.3.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.0"
+            "ver": "0.3.0"
           }
         },
         {
           "name": "flysystem",
-          "str": ">= 0.2.2",
+          "str": ">= 0.2.3",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.2.2"
+            "ver": "0.2.3"
           }
         }
       ],
@@ -70,6 +70,16 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "0.1.15",
+        "hash": "4f8606fe89074d93f8a64d24941d819df49939d2",
+        "time": 1798639661
+      },
+      {
+        "tag": "0.1.14",
+        "hash": "5adf5357cc754890094fc0c394c0ecf35e8d86de",
+        "time": 1797428067
+      },
       {
         "tag": "0.1.13",
         "hash": "ab07db905a5f3ef1951c1ba8dcf581a52cc3d94f",
@@ -109,31 +119,11 @@
         "tag": "0.1.6",
         "hash": "25caee7682db6cdf366d2bfe0f751d8db36677fa",
         "time": 1790251878
-      },
-      {
-        "tag": "0.1.5",
-        "hash": "47e736cb01e4d46c806af80074d0b96f3d0a2bbc",
-        "time": 1789843446
-      },
-      {
-        "tag": "0.1.4",
-        "hash": "e3ec9fe343dfd72a2ec1d0fe3f92528a6cff007a",
-        "time": 1789719302
-      },
-      {
-        "tag": "0.1.3",
-        "hash": "672937f8b98479f86ea7c6d73175ff8e6ccbeae2",
-        "time": 1789490287
-      },
-      {
-        "tag": "0.1.2",
-        "hash": "9ede5e49639c00f91b0f79be5500c7deae7128f0",
-        "time": 1789310423
       }
     ],
     "commit": {
-      "hash": "5adf5357cc754890094fc0c394c0ecf35e8d86de",
-      "time": 1797428067
+      "hash": "4f8606fe89074d93f8a64d24941d819df49939d2",
+      "time": 1798639661
     }
   }
 }

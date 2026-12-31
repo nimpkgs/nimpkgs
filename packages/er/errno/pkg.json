@@ -1,0 +1,59 @@
+{
+  "name": "errno",
+  "url": "https://github.com/nimpylib/errno",
+  "method": "git",
+  "description": "errno library like that in Python's stdlib",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/errno",
+  "doc": "https://errno.nimpylib.org",
+  "tags": [
+    "errorcode",
+    "errno",
+    "statuscode"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        },
+        {
+          "name": "handy_sugars",
+          "str": "^= 0.1.0",
+          "ver": {
+            "kind": "verCaret",
+            "ver": ""
+          }
+        },
+        {
+          "name": "autoconf_sugars",
+          "str": "^= 0.1.0",
+          "ver": {
+            "kind": "verCaret",
+            "ver": ""
+          }
+        },
+        {
+          "name": "jsbuiltins",
+          "str": "^= 0.1.0",
+          "ver": {
+            "kind": "verCaret",
+            "ver": ""
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "12bc9b87afa5aad5e12e27ddfb39e78ac907cf8a",
+      "time": 1798465795
+    }
+  }
+}

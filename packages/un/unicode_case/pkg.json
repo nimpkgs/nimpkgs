@@ -1,0 +1,44 @@
+{
+  "name": "unicode_case",
+  "url": "https://github.com/nimpylib/unicode_case",
+  "method": "git",
+  "description": "routines of unicode case like casefold",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/unicode_case",
+  "doc": "https://unicode-case.nimpylib.org",
+  "tags": [
+    "unicode",
+    "unicodedata",
+    "text",
+    "case-conversion"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        },
+        {
+          "name": "nimpatch",
+          "str": "^= 0.1.1",
+          "ver": {
+            "kind": "verCaret",
+            "ver": ""
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "896e3f97288fe91c9610c6522a1fa84419163ffe",
+      "time": 1798466131
+    }
+  }
+}

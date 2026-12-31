@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.40.5",
+      "version": "0.40.9",
       "requires": [
         {
           "name": "nim",
@@ -69,7 +69,7 @@
         },
         {
           "name": "https://github.com/elcritch/figdraw",
-          "str": "^= 0.55.1",
+          "str": "^= 0.55.3",
           "ver": {
             "kind": "verCaret",
             "ver": ""
@@ -157,10 +157,10 @@
         },
         {
           "name": "https://github.com/elcritch/matter",
-          "str": ">= 0.6.2",
+          "str": ">= 0.7.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.6.2"
+            "ver": "0.7.0"
           }
         },
         {
@@ -204,11 +204,27 @@
           }
         },
         {
+          "name": "https://github.com/mrichman/loadline",
+          "str": "#a35c33cfc208feea1cab6ba84b841b4fedb7f2bb",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
+          }
+        },
+        {
           "name": "https://github.com/elcritch/binny",
-          "str": ">= 0.15.1",
+          "str": ">= 0.16.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.15.1"
+            "ver": "0.16.0"
+          }
+        },
+        {
+          "name": "https://github.com/elcritch/nim-chronos",
+          "str": "#dev-openssl",
+          "ver": {
+            "kind": "verSpecial",
+            "ver": ""
           }
         }
       ],
@@ -217,6 +233,26 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.40.9",
+        "hash": "d5aafe514035679ab648b4c10bff4cf833ab3529",
+        "time": 1798689938
+      },
+      {
+        "tag": "v0.40.8",
+        "hash": "1b94e8504e09d5d48913870f87eb0cd457c05c3d",
+        "time": 1798675970
+      },
+      {
+        "tag": "v0.40.7",
+        "hash": "5b79e91c64b92364bc9bd1f9a69d1ff5906db8fd",
+        "time": 1798655224
+      },
+      {
+        "tag": "v0.40.6",
+        "hash": "a1110fb92a49f5d85d698befa9a5c57d59c8ffbf",
+        "time": 1798633666
+      },
       {
         "tag": "v0.40.5",
         "hash": "68992e0cddc35e1e3b183bcf5ef1cebfa4bbf3fa",
@@ -829,8 +865,8 @@
       }
     ],
     "commit": {
-      "hash": "68992e0cddc35e1e3b183bcf5ef1cebfa4bbf3fa",
-      "time": 1798476220
+      "hash": "d5aafe514035679ab648b4c10bff4cf833ab3529",
+      "time": 1798689938
     }
   }
 }

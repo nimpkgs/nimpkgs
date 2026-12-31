@@ -14,7 +14,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "2.1.6",
+      "version": "2.1.7",
       "requires": [
         {
           "name": "nim",
@@ -26,18 +26,18 @@
         },
         {
           "name": "https://github.com/gabearro/cps-runtime",
-          "str": "2.1.6",
+          "str": "2.1.7",
           "ver": {
             "kind": "verEq",
-            "ver": "2.1.6"
+            "ver": "2.1.7"
           }
         },
         {
           "name": "https://github.com/gabearro/cps-tls",
-          "str": "2.1.6",
+          "str": "2.1.7",
           "ver": {
             "kind": "verEq",
-            "ver": "2.1.6"
+            "ver": "2.1.7"
           }
         }
       ],
@@ -45,6 +45,11 @@
       "srcDir": "src"
     },
     "versions": [
+      {
+        "tag": "v2.1.7",
+        "hash": "f32917f05f9dfcb47136443c29de2affc4349d98",
+        "time": 1798610664
+      },
       {
         "tag": "v2.1.6",
         "hash": "f0a7e93e4730064000ff286dc3338bd27baf3970",
@@ -122,8 +127,8 @@
       }
     ],
     "commit": {
-      "hash": "f0a7e93e4730064000ff286dc3338bd27baf3970",
-      "time": 1798607168
+      "hash": "f32917f05f9dfcb47136443c29de2affc4349d98",
+      "time": 1798610664
     }
   }
 }

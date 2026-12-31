@@ -1,0 +1,56 @@
+{
+  "name": "verdictan",
+  "url": "https://github.com/verdictan/sdk?subdir=nim",
+  "method": "git",
+  "description": "Nim client for the Verdictan gateway and control-plane API",
+  "license": "MIT",
+  "web": "https://verdictan.com/docs/api/",
+  "tags": [
+    "api",
+    "client",
+    "http"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 1.6.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.6.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "go/v0.1.1",
+        "hash": "3c07240c6fb0aa5d936a5a0b77e88406e9d3effe",
+        "time": 1798609408
+      },
+      {
+        "tag": "v0.1.2",
+        "hash": "e0f56545027b0df8cfa198796e11954788f91c10",
+        "time": 1798585720
+      },
+      {
+        "tag": "v0.1.1",
+        "hash": "31a040cbd7d515957c8873e53791d57204b9c76e",
+        "time": 1798585229
+      },
+      {
+        "tag": "v0.1.0, go/v0.1.0",
+        "hash": "f90170a44ca72ccb2d642d70149c7cc05f4e38cf",
+        "time": 1798583767
+      }
+    ],
+    "commit": {
+      "hash": "e0de8444ffcd692f185859bbb45b930cfcd7b15e",
+      "time": 1798643945
+    }
+  }
+}

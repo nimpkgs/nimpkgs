@@ -1,0 +1,36 @@
+{
+  "name": "since_version",
+  "url": "https://github.com/nimpylib/since_version",
+  "method": "git",
+  "description": "like {.since.} in std/sugar but for custom versions and is nimdoc friendly",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/since_version",
+  "doc": "https://since-version.nimpylib.org",
+  "tags": [
+    "version",
+    "versioning",
+    "documentation",
+    "docs"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": "> 2.0.8",
+          "ver": {
+            "kind": "verLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "5636ee5ccdea9775674e0abe938bbdbc5980f123",
+      "time": 1774520033
+    }
+  }
+}

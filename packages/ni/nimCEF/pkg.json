@@ -1,16 +1,18 @@
 {
   "name": "nimCEF",
-  "url": "https://github.com/jangko/nimCEF",
+  "url": "https://github.com/emilianomsilva/nim-cef",
   "method": "git",
-  "description": "Nim wrapper for the Chromium Embedded Framework",
+  "description": "Modern Nim bindings for the Chromium Embedded Framework (CEF 158), generated from CEF's C API: full raw layer (198 structs layout/enum-verified) plus core wrappers (RAII strings, OwnedRef, JS bridge, resource manager). Successor to jangko/nimCEF. Linux verified.",
   "license": "MIT",
-  "web": "https://github.com/jangko/nimCEF",
+  "web": "https://github.com/emilianomsilva/nim-cef",
   "tags": [
     "chromium",
     "embedded",
     "framework",
     "cef",
-    "wrapper"
+    "wrapper",
+    "bindings",
+    "gui"
   ],
   "meta": {
     "nimble": {
@@ -18,19 +20,31 @@
       "requires": [
         {
           "name": "nim",
-          "str": ">= 0.18.1",
+          "str": ">= 2.0.0",
           "ver": {
             "kind": "verEqLater",
-            "ver": "0.18.1"
+            "ver": "2.0.0"
           }
         }
       ],
       "bin": [],
       "srcDir": ""
     },
+    "versions": [
+      {
+        "tag": "v0.1.1",
+        "hash": "f7bd9f4023ceec2ccd4d807ca0ff84cd09be1e21",
+        "time": 1797252476
+      },
+      {
+        "tag": "v0.1.0",
+        "hash": "9c2ce90d5f2215daddfc2f39c0d67a3ec53385b7",
+        "time": 1797198749
+      }
+    ],
     "commit": {
-      "hash": "1dd96ad929da209aa26947c8411b51eb0f824263",
-      "time": 1604126565
+      "hash": "f7bd9f4023ceec2ccd4d807ca0ff84cd09be1e21",
+      "time": 1797252476
     }
   }
 }

@@ -1,0 +1,103 @@
+{
+  "name": "metronome_web",
+  "url": "https://github.com/titanomachy/Metronome-Web",
+  "method": "git",
+  "description": "Linux web dashboard for scheduling shell commands, building workflows, and monitoring job runs with Metronome.",
+  "license": "MIT",
+  "web": "https://github.com/titanomachy/Metronome-Web",
+  "tags": [
+    "metronome",
+    "web",
+    "dashboard",
+    "scheduler",
+    "task-scheduler",
+    "jobs",
+    "tasks",
+    "cron",
+    "cronjob",
+    "timer",
+    "timers",
+    "systemd-timer",
+    "workflows",
+    "linux"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.10"
+          }
+        },
+        {
+          "name": "prologue",
+          "str": ">= 0.6.10",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.6.10"
+          }
+        },
+        {
+          "name": "karax",
+          "str": ">= 1.5.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "1.5.0"
+          }
+        },
+        {
+          "name": "nim_sqlite",
+          "str": ">= 0.5.1",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.5.1"
+          }
+        },
+        {
+          "name": "metronome",
+          "str": ">= 0.5.2",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.5.2"
+          }
+        },
+        {
+          "name": "nimcrypto",
+          "str": ">= 0.7.3",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.7.3"
+          }
+        },
+        {
+          "name": "htmlparser",
+          "str": ">= 0.1.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "0.1.0"
+          }
+        }
+      ],
+      "bin": [
+        "metronome_web"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "6737261e10a464fac7231383e0303ada0fb644b9",
+        "time": 1798586370
+      }
+    ],
+    "commit": {
+      "hash": "6737261e10a464fac7231383e0303ada0fb644b9",
+      "time": 1798586370
+    }
+  }
+}

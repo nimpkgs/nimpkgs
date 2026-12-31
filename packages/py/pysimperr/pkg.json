@@ -1,0 +1,35 @@
+{
+  "name": "pysimperr",
+  "url": "https://github.com/nimpylib/pysimperr",
+  "method": "git",
+  "description": "Simple error(exception) types like Python's in pure Nim",
+  "license": "MIT",
+  "web": "https://github.com/nimpylib/pysimperr",
+  "doc": "https://pysimperr.nimpylib.org",
+  "tags": [
+    "exceptions",
+    "python",
+    "stdlib"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": "> 2.0.8",
+          "ver": {
+            "kind": "verLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "commit": {
+      "hash": "3b8ec80fa03b5c3a96dd287c2aa92611c11befa1",
+      "time": 1775203383
+    }
+  }
+}

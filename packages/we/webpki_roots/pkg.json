@@ -1,0 +1,43 @@
+{
+  "name": "webpki_roots",
+  "url": "https://github.com/iftech/nim-webpki-roots",
+  "method": "git",
+  "description": "Mozilla's root certificates as PEM",
+  "license": "MIT or Apache License 2.0 (code), MPL 2.0 (certificates)",
+  "web": "https://github.com/iftech/nim-webpki-roots",
+  "tags": [
+    "certificates",
+    "tls",
+    "ssl",
+    "x509",
+    "crypto"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.8",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.8"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": ""
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "c73dd6407776cc3558cb9415964189f4593dec73",
+        "time": 1798541881
+      }
+    ],
+    "commit": {
+      "hash": "c73dd6407776cc3558cb9415964189f4593dec73",
+      "time": 1798541881
+    }
+  }
+}

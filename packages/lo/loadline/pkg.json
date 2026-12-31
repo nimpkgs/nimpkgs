@@ -1,0 +1,40 @@
+{
+  "name": "loadline",
+  "url": "https://github.com/mrichman/loadline",
+  "method": "git",
+  "description": "Cross-platform system monitor: Nim + native web view (~1 MB binary), with TUI and Prometheus modes",
+  "license": "MIT",
+  "web": "https://github.com/mrichman/loadline",
+  "tags": [
+    "app",
+    "desktop",
+    "system-monitor",
+    "webview",
+    "tui",
+    "prometheus"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.0",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.2.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.2.0"
+          }
+        }
+      ],
+      "bin": [
+        "loadline"
+      ],
+      "srcDir": "src"
+    },
+    "hasBin": true,
+    "commit": {
+      "hash": "a35c33cfc208feea1cab6ba84b841b4fedb7f2bb",
+      "time": 1798390463
+    }
+  }
+}

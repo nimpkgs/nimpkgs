@@ -1,0 +1,46 @@
+{
+  "name": "wisp",
+  "url": "https://github.com/emilianomsilva/wisp",
+  "method": "git",
+  "description": "Native compiled GUI library for Nimony (Nim 3) 6.0.0+: declarative widgets, constraint layout, UTF-8 text, OpenGL/Vulkan/CPU 2D/3D rendering over Wayland, X11, Win32 and Cocoa. Zero SDL2.",
+  "license": "MIT",
+  "web": "https://github.com/emilianomsilva/wisp",
+  "tags": [
+    "gui",
+    "ui",
+    "widgets",
+    "nimony",
+    "opengl",
+    "vulkan",
+    "wayland",
+    "desktop"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "0.1.0",
+      "requires": [
+        {
+          "name": "nimony",
+          "str": ">= 6.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "6.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v0.1.0",
+        "hash": "9e1881ff384346631052591c1001151657fd0246",
+        "time": 1798667443
+      }
+    ],
+    "commit": {
+      "hash": "9e1881ff384346631052591c1001151657fd0246",
+      "time": 1798667443
+    }
+  }
+}
