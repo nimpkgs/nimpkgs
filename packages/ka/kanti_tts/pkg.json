@@ -1,0 +1,46 @@
+{
+  "name": "kanti_tts",
+  "url": "https://github.com/kantiai/kanti-tts-nim",
+  "method": "git",
+  "description": "A small English voice that speaks offline: text to speech in 254 KB, voice included",
+  "license": "Apache-2.0",
+  "web": "https://github.com/kantiai/kanti-tts-nim",
+  "tags": [
+    "tts",
+    "text-to-speech",
+    "speech",
+    "voice",
+    "offline",
+    "audio",
+    "accessibility",
+    "embedded"
+  ],
+  "meta": {
+    "nimble": {
+      "version": "1.0.1",
+      "requires": [
+        {
+          "name": "nim",
+          "str": ">= 2.0.0",
+          "ver": {
+            "kind": "verEqLater",
+            "ver": "2.0.0"
+          }
+        }
+      ],
+      "bin": [],
+      "srcDir": "src"
+    },
+    "versions": [
+      {
+        "tag": "v1.0.1",
+        "hash": "33cf20106c937a060d62b7a91dbf57016ece59b4",
+        "time": 1798709673
+      }
+    ],
+    "commit": {
+      "hash": "8ad0767f71feaf251c47483f3c2e70437be98155",
+      "time": 1798747868
+    }
+  }
+}

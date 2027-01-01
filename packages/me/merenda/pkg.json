@@ -17,7 +17,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.40.9",
+      "version": "0.41.0",
       "requires": [
         {
           "name": "nim",
@@ -69,7 +69,7 @@
         },
         {
           "name": "https://github.com/elcritch/figdraw",
-          "str": "^= 0.55.3",
+          "str": "^= 0.56.0",
           "ver": {
             "kind": "verCaret",
             "ver": ""
@@ -233,6 +233,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v0.41.0",
+        "hash": "232d99f768c9e735da9dd2f0408e342565be769f",
+        "time": 1798776080
+      },
       {
         "tag": "v0.40.9",
         "hash": "d5aafe514035679ab648b4c10bff4cf833ab3529",
@@ -865,8 +870,8 @@
       }
     ],
     "commit": {
-      "hash": "d5aafe514035679ab648b4c10bff4cf833ab3529",
-      "time": 1798689938
+      "hash": "232d99f768c9e735da9dd2f0408e342565be769f",
+      "time": 1798776080
     }
   }
 }

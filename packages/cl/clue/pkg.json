@@ -23,7 +23,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "0.3.15",
+      "version": "0.3.16",
       "requires": [
         {
           "name": "nim",
@@ -75,10 +75,10 @@
         },
         {
           "name": "datpkgr",
-          "str": "#head",
+          "str": ">= 0.1.16",
           "ver": {
-            "kind": "verSpecial",
-            "ver": ""
+            "kind": "verEqLater",
+            "ver": "0.1.16"
           }
         },
         {
@@ -97,6 +97,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "0.3.16",
+        "hash": "640ce6ee5d596ffb7bb215fb81e3c08b5fbb9124",
+        "time": 1798722763
+      },
       {
         "tag": "0.3.15",
         "hash": "b39b05c7eada967279136cfad303ff0776747403",
@@ -264,8 +269,8 @@
       }
     ],
     "commit": {
-      "hash": "b39b05c7eada967279136cfad303ff0776747403",
-      "time": 1798640009
+      "hash": "640ce6ee5d596ffb7bb215fb81e3c08b5fbb9124",
+      "time": 1798722763
     }
   }
 }

@@ -15,7 +15,7 @@
   ],
   "meta": {
     "nimble": {
-      "version": "5.7.2",
+      "version": "5.8.0",
       "requires": [
         {
           "name": "nim",
@@ -41,6 +41,11 @@
     },
     "hasBin": true,
     "versions": [
+      {
+        "tag": "v5.8.0",
+        "hash": "86386b099dc18b6a4242f3fb353946867d25129e",
+        "time": 1798725484
+      },
       {
         "tag": "v5.7.2",
         "hash": "fa09228817ff16aa337bc75ff2eba61c213712ae",
@@ -188,8 +193,8 @@
       }
     ],
     "commit": {
-      "hash": "fa09228817ff16aa337bc75ff2eba61c213712ae",
-      "time": 1797346691
+      "hash": "b6a98ec1fc0e2b666eea1d2988bc6249c7b175ea",
+      "time": 1798725789
     }
   }
 }

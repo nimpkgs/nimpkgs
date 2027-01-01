@@ -12,11 +12,11 @@
   ],
   "meta": {
     "nimble": {
-      "version": "1.2.3",
+      "version": "1.2.4",
       "requires": [
         {
           "name": "questionable",
-          "str": ">= 0.10.13 & < 0.11.0",
+          "str": ">= 0.10.13 & < 0.12.0",
           "ver": {
             "kind": "verIntersect",
             "ver": ""
@@ -51,6 +51,11 @@
       "srcDir": ""
     },
     "versions": [
+      {
+        "tag": "v1.2.4",
+        "hash": "393316c36a2b5088337f4271afd3d2b035b53aae",
+        "time": 1798703669
+      },
       {
         "tag": "v1.2.3",
         "hash": "afa6692fedada8a245270aec52bf63bb997cbf4e",
@@ -103,8 +108,8 @@
       }
     ],
     "commit": {
-      "hash": "fb117e5bd200ef1b4e5d27b9f3b85d63dcf9aa85",
-      "time": 1776693916
+      "hash": "f1c91dab929385f4017a821709a5f78f5f86770e",
+      "time": 1798703709
     }
   }
 }
